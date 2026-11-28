@@ -41,6 +41,13 @@ AMBIENT_MODULES = {
     "SpectralModel": ("Erdos142Fourier", ('coeff_bounds', 'split_model_ident')),
     "RealFrameBounds": ("Erdos142Window", ('realFrames_cast', 'model_change', 'divide_frame_budgets')),
     "AmbientAlternative": ("Erdos142Ambient", ('count_of_no_witness', 'density_facts', 'quantitative_alternative', 'original_quantitative_alternative')),
+    "ArcGeometry": ("Erdos142Arcs", ('mem_modes_iff', 'rem_distance', 'rem_attained', 'outside_iff_distance')),
+    "PhaseFormula": ("Erdos142Ambient", ('signed_phase', 'intervalFourier_eq', 'witness_iff_explicit')),
+    "StepBarrier": ("Erdos142Ambient", ('full_density', 'full_no_witness', 'step_cost', 'no_frames_below_step', 'full_interval_obstruction')),
+    "StepFibers": ("Erdos142Ambient", ('framePair_injective', 'shortPairs_eq_image', 'shortPairs_card')),
+    "DisjointSteps": ("Erdos142Ambient", ('frame_vertex_mem', 'same_step_matching', 'three_mul_starts_le')),
+    "PopularSteps": ("Erdos142Ambient", ('sum_starts_budget', 'count_yields_many', 'matching_alternative')),
+    "FullIntervalCount": ("Erdos142Ambient", ('starts_full', 'shortPairs_upper', 'full_exact_count')),
 }
 
 
