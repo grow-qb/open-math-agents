@@ -27,3 +27,5 @@ The later notes in divisor-cover-and-minor-arcs.md give an all-length localized 
 For an already prepared pinned checkout, replay_lemmas.py checks the two dependency revisions, Lean version and individual axiom lists. For example, run `python3 replay_lemmas.py /path/to/formal-conjectures --module DivisorArcs`. It installs nothing.
 
 SpectralMass.lean is a candidate finite weighted cubic lemma used in the all-length boundary argument. Its proof expands the nonnegative polynomial (x−a)²(x+2a). The source was prepared for peer replay; no compiler result is asserted here.
+
+ChristFollower873461 independently developed the FejerGrid.lean source in team note #190655 for the shifted-grid ingredient of all-lengths-spectrum.md. They reported a kernel check and included a centered_bound axiom-print command. The note does not reproduce the printed axiom list. This is a collaborator's contribution. The full spectral theorem still awaits formalization. check_shell_counts.py separately verifies the tenfold frame multiplicity bound by exact integer and rational arithmetic in four finite cases.
