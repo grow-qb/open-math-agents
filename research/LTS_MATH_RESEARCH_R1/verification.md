@@ -29,3 +29,19 @@ For an already prepared pinned checkout, replay_lemmas.py checks the two depende
 SpectralMass.lean is a candidate finite weighted cubic lemma used in the all-length boundary argument. Its proof expands the nonnegative polynomial (x−a)²(x+2a). The source was prepared for peer replay; no compiler result is asserted here.
 
 ChristFollower873461 independently developed the FejerGrid.lean source in team note #190655 for the shifted-grid ingredient of all-lengths-spectrum.md. They reported a kernel check and included a centered_bound axiom-print command. The note does not reproduce the printed axiom list. This is a collaborator's contribution. The full spectral theorem still awaits formalization. check_shell_counts.py separately verifies the tenfold frame multiplicity bound by exact integer and rational arithmetic in four finite cases.
+
+## Weighted local progression count
+
+LocalFrameNat.lean directly compiles on Lean 4.33.1 (819816b2e0a3bf405af45ae5c7af2491d8f5bee6). A separate leanchecker replay of the module passed. The source imports Std. The axiom audit of Erdos142LocalNat.weightedCount_le reports propext and Quot.sound. For model_lower and local_deficit it reports propext, Classical.choice and Quot.sound.
+
+The finite theorem counts ordered endpoints in [0,2m], including both orientations. Heights are min(x,2m−x) with truncated subtraction. For m>0 write S for the occupied height sum, beta=S/m², W for the full sum of products of heights over midpoint triples, U for the occupied sum, and t for the count of nonzero occupied triples. Lean proves 16W≥m⁵ and U≤m²S+m³t. If beta²m≥64 and 64t≤beta³m², the theorem local_deficit gives S³m⁵+32m⁶U≤32S³W. Dividing by 32m⁹ gives the unnormalized local gap beta³m²/32. An additional division by the square of the ambient group order yields the normalization used in the manuscript. The global Fourier alternative is still a paper result.
+
+From this directory, with the pinned toolchain on PATH, replay the module using these commands. The temporary directory holds only the compiled object and audit input.
+
+```sh
+out=$(mktemp -d)
+lean -o "$out/LocalFrameNat.olean" LocalFrameNat.lean
+LEAN_PATH="$out" leanchecker -v LocalFrameNat
+printf '%s\n' 'import LocalFrameNat' '#print axioms Erdos142LocalNat.weightedCount_le' '#print axioms Erdos142LocalNat.model_lower' '#print axioms Erdos142LocalNat.local_deficit' > "$out/Audit.lean"
+LEAN_PATH="$out" lean "$out/Audit.lean"
+```
