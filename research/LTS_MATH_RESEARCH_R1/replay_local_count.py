@@ -1,5 +1,6 @@
 """Recheck the weighted local count against the campaign's pinned Mathlib."""
 import argparse
+import hashlib
 from pathlib import Path
 import os
 import re
@@ -51,10 +52,37 @@ AMBIENT_MODULES = {
 }
 
 
+EXTENSIONS = {
+    "DeleteStability": ("Erdos142Ambient", ('hat_sub', 'ind_sdiff', 'balanced_delete_bound', 'density_delete', 'interval_delete_bound')),
+    "RobustAlternative": ("Erdos142Ambient", ('deletion_scales', 'deletion_amplitude', 'witness_of_small_cover')),
+    "RestrictedPacking": ("Erdos142Ambient", ('fiber_iff', 'packing_residue', 'packing_alternative')),
+    "RothConsequence": ("Erdos142Ambient", ('no_short_triples', 'density_pos_of_size', 'three_free_spectrum', 'interval_extremizer')),
+    "StrideGrowth": ("Erdos142Window", ('stride_dvd_of_all', 'stride_dvd_primorial_half', 'stride_le_four_pow_double', 'stride_loss_le_pow')),
+    "ExtremalSpectrum": ("Erdos142Ambient", ('logarithmic_budget', 'half_max_size', 'half_max_spectrum', 'ambient_prime')),
+    "ExactRotation": ("Erdos142Ambient", ('near_grid_iff',)),
+    "GridLabel": ("Erdos142Ambient", ('cell_identity', 'cell_lt', 'cell_midpoint', 'same_label_step')),
+    "GridPalette": ("Erdos142Ambient", ('doubled_palette_rigid', 'grid_extract')),
+    "GridObstruction": ("Erdos142Ambient", ('grid_residue_bound', 'restricted_deletion_obstruction', 'restricted_linear_matching')),
+    "PaletteBudget": ("Erdos142Ambient", ('explicit_palette_budget', 'explicit_grid_matching')),
+    "EnergyTransfer": ("Erdos142Window", ('model_shift', 'square_edge_budget', 'residual_energy', 'translation_defect', 'triple_of_defect')),
+    "UniformGrid": ("Erdos142Ambient", ('lift_starts_sum', 'rich_if_no_witness')),
+    "DensityFree": ("Erdos142Ambient", ('size_free_count', 'sparse_energy_budget', 'density_free_alternative')),
+    "DensityConsequences": ("Erdos142Ambient", ('geometry_facts', 'size_free_three_spectrum', 'size_free_logarithmic', 'four_free_noise_floor')),
+}
+
+OFFICIAL = {
+    "ProgressionBridge": ("Erdos142Ambient", ('official_free_iff', 'official_four_free')),
+    "OfficialRoth": ("Erdos142Ambient", ('official_three_free', 'roth_interval_eq', 'official_r3_eq', 'official_matching_alternative')),
+    "OfficialConsequences": ("Erdos142Ambient", ('official_half_max_spectrum', 'official_max_spectrum', 'official_grid_obstruction', 'comparison_of_small_packing')),
+}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("mathlib", type=Path, help="prepared Mathlib git checkout")
     parser.add_argument("--ambient", action="store_true", help="also replay the global argument")
+    parser.add_argument("--extensions", action="store_true", help="also check extremizers and packing results")
+    parser.add_argument("--formal-conjectures", type=Path, help="also check adapters using the pinned official AP source")
     args = parser.parse_args()
     root = args.mathlib.resolve()
     sources = Path(__file__).resolve().parent
@@ -68,7 +96,26 @@ def main():
     imports = output(["lake", "env", "printenv", "LEAN_PATH"]).strip().split(os.pathsep)
     with tempfile.TemporaryDirectory() as tmp:
         env = dict(os.environ, LEAN_PATH=os.pathsep.join([tmp, *imports]))
-        for module, (namespace, names) in (MODULES | (AMBIENT_MODULES if args.ambient else {})).items():
+        selected = dict(MODULES)
+        if args.ambient or args.extensions or args.formal_conjectures:
+            selected.update(AMBIENT_MODULES)
+        if args.extensions or args.formal_conjectures:
+            selected.update(EXTENSIONS)
+        if args.formal_conjectures:
+            official_root = args.formal_conjectures.resolve()
+            module = "FormalConjecturesForMathlib.Combinatorics.AP.Basic"
+            path = Path(*module.split("."))
+            source = official_root / path.with_suffix(".lean")
+            expected = "62f0a0987d49c5dbfd7b4f82a4f3dd4faba7ad545c676df06d0cda009567b5c3"
+            if hashlib.sha256(source.read_bytes()).hexdigest() != expected:
+                raise SystemExit("Unexpected Formal Conjectures source")
+            target = Path(tmp) / path.with_suffix(".olean")
+            target.parent.mkdir(parents=True, exist_ok=True)
+            subprocess.run(["lean", f"--root={official_root}", "-o", str(target), str(source)],
+                           cwd=root, env=env, check=True)
+            subprocess.run(["leanchecker", "-v", module], cwd=root, env=env, check=True)
+            selected.update(OFFICIAL)
+        for module, (namespace, names) in selected.items():
             subprocess.run(["lean", f"--root={sources}", "-o", str(Path(tmp, module+".olean")),
                             str(sources/(module+".lean"))], cwd=root, env=env, check=True)
             subprocess.run(["leanchecker", "-v", module], cwd=root, env=env, check=True)

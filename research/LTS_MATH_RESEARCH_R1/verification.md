@@ -1,5 +1,12 @@
 # Proof and verification status
 
+The full local, ambient and density-free alternatives are proved. Start with density-free.md and AmbientAlternative.lean. The reproducible checks use Lean 4.33.1, Mathlib commit 0df444a360eaa60ab8c11dca51a86af692955474, and the three axioms propext, Classical.choice and Quot.sound. To replay the extremizer adapters as well, give the source root of Formal Conjectures commit 9097e2f90e66d2f6244209cb1c07f7120d17ec53. The script checks the SHA-256 of its actual progression definitions before compilation.
+
+    python3 replay_local_count.py /path/to/mathlib --formal-conjectures /path/to/formal-conjectures
+
+With a prepared pinned Mathlib checkout and its lean, leanchecker and lake on PATH, the script creates a fresh output directory. Use --extensions for the research theorems without the official adapters, or --ambient for the initial complete dichotomy and its short-step decomposition. Historical verification milestones follow below.
+
+
 The assigned statements, respectively the sparse cyclic progression threshold and the exact asymptotic for r₃, remain open in this campaign. All uploaded files are research supplements.
 
 | File | Status |

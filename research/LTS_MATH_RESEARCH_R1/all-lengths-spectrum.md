@@ -1,5 +1,7 @@
 # An ambient minor-arc coefficient at every sufficiently large length
 
+**Verification update.** AmbientAlternative.lean proves both the finite arbitrary-set alternative and its original numerical constants. DensityFree.lean subsequently removes its input-density requirement. The separate dyadic argument below is preserved in its historical form.
+
 Working paper for the three-term variant of Erdős #142. The result below gives a smaller coefficient than the typical-scale bound, but at the original ambient scale and without an exceptional set of lengths. This argument has not been formally verified. It builds on the local Fourier deficit argument in eilamc14's MinorArcSpectrum.md.
 
 **Claim.** Let D≥2, Q=lcm(1,...,D), A⊆[1,N] be three-term-free, and α=|A|/N. Assume |A|≥r₃(N)/2 and α²N≥C Q D⁹ for a sufficiently large absolute C. For every prime 2N<p<4N, set f=1_A−α1_[1,N] on the field of p elements. There is a frequency ξ such that, with normalized Fourier transform,
