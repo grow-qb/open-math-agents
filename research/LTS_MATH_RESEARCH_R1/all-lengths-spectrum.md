@@ -64,3 +64,14 @@ Take B=10⁹QD⁹ and c₀=1/64. The size assumption gives α²N≥2³⁰B. The 
           ≤ 10¹² p s (1/m) sum_i w_i |h|².
 
 At most five dyadic L satisfy L/4≤b(x)≤4L. The total upper bound is therefore ≤5·10¹² p s αN ≤2·10¹³ s αN². Combining the two bounds gives s≥α²/(1.44·10¹⁷ B), which implies the stated, weaker rounded constant. No numerical optimization is intended.
+
+## A quantitative alternative for arbitrary sets
+
+The proof gives a second conclusion that also applies to sets containing progressions. Under the same size assumption α²N≥10¹⁹ QD⁹, let T_Q count ordered nonzero three-term progressions in A whose integer step is divisible by Q and has absolute value at most N/(10⁹D⁹). Then at least one of the following holds:
+
+    T_Q ≥ α³N²/(10¹⁷ QD⁹);
+    for every prime 2N<p<4N the claimed minor coefficient is at least α²/(10²⁷ QD⁹).
+
+To check this extension, retain centers with β_a²m_L≥64 instead of 32. The mass discarded by this cutoff is at most 240sqrt(BN), which leaves the bound αN/2 in force. Call a retained center rich if its index support contains at least β_a³m_L²/64 ordered nonzero progressions of the local A-set. Otherwise its weighted actual count, including the diagonal, is at most β_a m_L + β_a³m_L²/64 ≤ β_a³m_L²/32. The lower bound for the model count is β_a³m_L²/16. Thus every retained center which is not rich satisfies the same local Fourier-deficit bound.
+
+At a rich center, divide its unweighted count of nonzero frames by m_L. Each such frame is an integer progression in A with an admissible Q-step, since its index step has magnitude at most m_L−1. A given ordered frame belongs to at most 2m_L centers at any one scale. Its first point belongs to at most five enlarged shells. Summing these divided counts gives at most 10 T_Q. If the rich centers carry at least half the lower bound α³N²/(7200B) on the sum of m_Lβ_a³, this proves T_Q≥α³N²/(9216000B), which implies the displayed weaker bound. Otherwise the spectral argument on the other centers has at least half the original mass. This costs only a factor two in the coefficient bound, still within the rounded constant 10²⁷. Both alternatives refer to the original A. No uniformity of A within residue classes is assumed.
