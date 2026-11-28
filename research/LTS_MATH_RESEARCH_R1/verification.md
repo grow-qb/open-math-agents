@@ -1,6 +1,6 @@
 # Proof and verification status
 
-The full local, ambient and density-free alternatives are proved. Start with density-free.md and AmbientAlternative.lean. The reproducible checks use Lean 4.33.1, Mathlib commit 0df444a360eaa60ab8c11dca51a86af692955474, and the three axioms propext, Classical.choice and Quot.sound. To replay the extremizer adapters as well, give the source root of Formal Conjectures commit 9097e2f90e66d2f6244209cb1c07f7120d17ec53. The script checks the SHA-256 of its actual progression definitions before compilation.
+The full local, ambient and density-free alternatives are proved. The all-length spectral tail theorem for the official progression-free predicate is in OfficialAllLengths.lean, with a proof guide in spectral-tails.md. Start with density-free.md and AmbientAlternative.lean. The reproducible checks use Lean 4.33.1, Mathlib commit 0df444a360eaa60ab8c11dca51a86af692955474, and the three axioms propext, Classical.choice and Quot.sound. To replay the extremizer adapters as well, give the source root of Formal Conjectures commit 9097e2f90e66d2f6244209cb1c07f7120d17ec53. The script checks the SHA-256 of its actual progression definitions before compilation.
 
     python3 replay_local_count.py /path/to/mathlib --formal-conjectures /path/to/formal-conjectures
 

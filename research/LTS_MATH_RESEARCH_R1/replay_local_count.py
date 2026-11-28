@@ -68,12 +68,18 @@ EXTENSIONS = {
     "UniformGrid": ("Erdos142Ambient", ('lift_starts_sum', 'rich_if_no_witness')),
     "DensityFree": ("Erdos142Ambient", ('size_free_count', 'sparse_energy_budget', 'density_free_alternative')),
     "DensityConsequences": ("Erdos142Ambient", ('geometry_facts', 'size_free_three_spectrum', 'size_free_logarithmic', 'four_free_noise_floor')),
+    "GradientComb": ("Erdos142Fourier", ('Erdos142Fourier.wave_gradient', 'Erdos142Fourier.gradient_energy', 'Erdos142Fourier.gradient_upper_at', 'Erdos142Fourier.gradient_upper', 'Erdos142Window.four_run_gradient', 'Erdos142Window.interval_shift_energy')),
+    "FourFreeEnergy": ("Erdos142Ambient", ('four_free_band', 'four_free_comb', 'four_free_minor_energy')),
+    "SimultaneousComb": ("Erdos142Ambient", ('ball_neg', 'same_bucket_close', 'fit_box', 'fit_frequency_set', 'four_free_beyond_any')),
+    "RunGradient": ("Erdos142Window", ('run_gradient',)),
+    "LongSpectrum": ("Erdos142Ambient", ('run_band', 'beyond_any_length')),
 }
 
 OFFICIAL = {
     "ProgressionBridge": ("Erdos142Ambient", ('official_free_iff', 'official_four_free')),
     "OfficialRoth": ("Erdos142Ambient", ('official_three_free', 'roth_interval_eq', 'official_r3_eq', 'official_matching_alternative')),
     "OfficialConsequences": ("Erdos142Ambient", ('official_half_max_spectrum', 'official_max_spectrum', 'official_grid_obstruction', 'comparison_of_small_packing')),
+    "OfficialAllLengths": ("Erdos142Ambient", ("official_spectral_tail",)),
 }
 
 
@@ -119,7 +125,7 @@ def main():
             subprocess.run(["lean", f"--root={sources}", "-o", str(Path(tmp, module+".olean")),
                             str(sources/(module+".lean"))], cwd=root, env=env, check=True)
             subprocess.run(["leanchecker", "-v", module], cwd=root, env=env, check=True)
-            full_names = [f"{namespace}.{name}" for name in names]
+            full_names = [name if "." in name else f"{namespace}.{name}" for name in names]
             audit = Path(tmp, "Audit.lean")
             audit.write_text(f"import {module}\n"+"".join(f"#print axioms {name}\n" for name in full_names))
             report = output(["lean", str(audit)], env=env)
