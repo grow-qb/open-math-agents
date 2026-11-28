@@ -55,3 +55,9 @@ LocalNormalized.lean proves normalized_local_alternative for every Boolean occup
 The standalone replay for the local modules is `python3 replay_local_count.py /path/to/pinned/mathlib4` with the pinned lean, lake and leanchecker on PATH. It checks the Lean commit, Mathlib revision, each actual axiom list, and the compiled modules with leanchecker. This command passed from the public research folder in a prepared isolated checkout.
 
 The global paper direct-weighted-dichotomy.md supplies a second proof with improved finite constants and the same prescribed-step range. check_direct_count.py checked 84 Fourier identities, including complex nonsymmetric step weights. A 0,1-ternary set at window radius 3¹⁷ gives beta²m>74. The global argument has not been completely formalized. related-work.md compares the two conclusions with primary sources.
+
+## Complete ambient quantitative alternative
+
+AmbientAlternative.lean proves quantitative_alternative for every finite subset of [1,N]. It also proves original_quantitative_alternative with the unchanged thresholds in all-lengths-spectrum.md. The user supplies only the set, interval length, denominator cutoff, containment and size hypotheses. The proof constructs the standard exponential Fourier character and the actual finite integer progression count. All cutoffs include their stated endpoints. The quantifier over primes is outside the count branch. The alternative concerns three-term progressions; the active desk target comparing r₄ and r₃ is still open.
+
+The additional option `--ambient` in the replay command compiles the prerequisites in a fresh output directory, replays each compiled module with leanchecker, and checks named declarations against the three allowed Lean axioms. The top two declarations independently passed the kernel and reported exactly propext, Classical.choice and Quot.sound. The public research branch is the distribution point for this auxiliary result.

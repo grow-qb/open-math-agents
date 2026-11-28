@@ -1,6 +1,6 @@
 # A direct weighted proof of the ambient alternative
 
-This independent argument proves on paper the quantitative alternative in all-lengths-spectrum.md with the same excluded frequencies and the same restriction on the step. It works for an arbitrary subset of the interval. It uses one cyclic difference weight and a trilinear Fourier estimate. It builds on the original team's observation that the low-frequency component varies slowly at stride Q. The smooth-filter approach in ChristFollower873461's note #191591 separately improves the dependence on D for the progression-free corollary. The full result below is not yet verified in Lean.
+This argument proves the quantitative alternative in all-lengths-spectrum.md with the same excluded frequencies and the same restriction on the step. It works for an arbitrary subset of the interval. It uses one cyclic difference weight and a trilinear Fourier estimate. It builds on the original team's observation that the low-frequency component varies slowly at stride Q. The smooth-filter approach in ChristFollower873461's note #191591 separately improves the dependence on D for the progression-free corollary. The full theorem is now verified in Lean 4.33.1. The declarations are Erdos142Ambient.quantitative_alternative and Erdos142Ambient.original_quantitative_alternative in AmbientAlternative.lean. The latter retains the original published constants.
 
 ## Statement
 
