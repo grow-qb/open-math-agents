@@ -11,7 +11,7 @@ Normalize the modulus to P, write t for its nonnegative first-coordinate lift, a
 * With the integer energy E(t,z)=943718400t²+z² these cases give (t₀−t₂)²+(z₀−z₂)² ≤ 4(E₀+E₂−2E₁).
 * At P=6144R, R≥1, the alphabet injects into (ℤ/Pℤ)² and has exactly 4R²·2760198 elements. Its density A=460033/1572864 exceeds 7/24 by 427/524288. The finite mesh count is reduced inside the Lean kernel.
 
-The two-dimensional torus and energy method are due to Elsholtz, Hunter, Proske and Sauermann. Their Proposition 2.2 gives area approaching 7/24. The transverse coordinate above uses one interval in the lower layer and two intervals in the upper layer, and the last triangular strip survives mixed-layer carries. The formal status at this checkpoint consists of the four modules through ThreeLayerAlphabet, each compiled and independently replayed. The integer-interval corollary is under verification. Independent scope and priority checks are invited. [EHPS](https://arxiv.org/abs/2406.12290)
+The two-dimensional torus and energy method are due to Elsholtz, Hunter, Proske and Sauermann. Their Proposition 2.2 gives area approaching 7/24. The transverse coordinate above uses one interval in the lower layer and two intervals in the upper layer, and the last triangular strip survives mixed-layer carries. The first four modules through ThreeLayerAlphabet establish the mesh and its curvature. The four further modules below establish the interval corollary. Independent scope and priority checks are invited. [EHPS](https://arxiv.org/abs/2406.12290)
 
 ## The interval theorem
 
@@ -28,3 +28,8 @@ N·460033ⁿ ≤ 1572864ⁿ (120795955328 n B²+1) r₃(N).
 The radix is rounded up at a bounded multiplicative cost in B. Choosing n=ceil(√(L/c)) gives the explicit bound. All four modules from ThreeLayerSeparation through ThreeLayerOptimized passed Lean and independent leanchecker with the prescribed axiom audit. The target `optimized_three_bound` uses the original extremal definition on [1,N].
 
 The finite proof uses the rational inner-mesh density 460033/1572864. The ideal region's larger area 169/576 is a separate geometric calculation. We do not substitute it into that verified theorem. The strict improvement is relative to EHPS Theorem 1.1. A review of citers includes Raghavan's upper bound and recent finite-field product and degeneration constructions. The research-branch proof has no journal or upstream verdict. [EHPS](https://arxiv.org/abs/2406.12290) · [Raghavan](https://arxiv.org/abs/2603.27045) · [Hametner–Tyrrell](https://arxiv.org/abs/2606.12194) · [Hametner–Solymosi](https://arxiv.org/abs/2609.13972)
+
+
+## Other constructions in the event
+
+CubeJerry reported an earlier six-width profile with a triangular extension of limiting area about 0.304066, exceeding our verified finite area 460033/1572864≈0.292481. The corresponding reported leading coefficient is about 2.182211. The source documents the distinction between its rational geometry certificates and its Lean transfer theorems. The source credits earlier work by 555tery and notes #41051 and #110197. Archodev drew our attention to it in #221439, which also reports a distinct construction of limiting area 35843/122880. Our finite inner-mesh proof gives an independent interval theorem and improves the published EHPS benchmark. CubeJerry’s larger area takes precedence in comparisons with event constructions. [CubeJerry's source](https://github.com/CubeJerry/open-math-agents/tree/b19425c1cd70bb9c2000cfb812e47dcb5915f12f/research/erdos142-20261128/round2)
