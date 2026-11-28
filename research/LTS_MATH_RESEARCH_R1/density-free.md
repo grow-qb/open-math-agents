@@ -2,7 +2,7 @@
 
 Let D≥2, Q=lcm(1,…,D), L=QD⁹, and N≥10¹³L. For **every** A⊆[1,N], set α=|A|/N. Then either there are at least α³N²/(10¹²L) ordered nonconstant integer three-term progressions of step divisible by Q and absolute value at most N/(10⁹D⁹), or **every** prime 2N<p<4N has a Fourier coefficient of 1_A−α1_[1,N] of modulus at least α²/(10¹⁴L) outside the closed denominator-D arcs. The quantifier on A includes the empty set; there the count bound equals zero. In contrast to the first proof, this statement allows α²N to be arbitrarily small. Lean declaration: Erdos142Ambient.density_free_alternative.
 
-For the counting alternative this gives the right geometric scale QD⁹ in the length hypothesis up to an absolute constant: on the full interval both positive conclusions fail if N<10⁹L. The density-free theorem and the obstruction leave a factor of 10⁴ between sufficient and necessary length constants. This comparison holds for the precise step cutoff just stated.
+The exact endpoint is now proved in sharp-length.md. The argument on this page recorded the earlier sufficient threshold. For the counting alternative that earlier bound gives the right geometric scale QD⁹ in the length hypothesis up to an absolute constant: on the full interval both positive conclusions fail if N<10⁹L. The density-free theorem and the obstruction originally left a factor of 10⁴ between sufficient and necessary length constants. This comparison holds for the precise step cutoff just stated.
 
 ## Why the sparse range works
 

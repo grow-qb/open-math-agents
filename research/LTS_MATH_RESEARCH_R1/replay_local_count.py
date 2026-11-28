@@ -77,6 +77,7 @@ EXTENSIONS = {
     "MinorTail": ("Erdos142Ambient", ('minor_tail_span', 'generator_in_span', 'escape_large_minor', 'many_minor_frequencies')),
     "DissociatedMinor": ("Erdos142Ambient", ('signed_sum_word', 'addSpan_word', 'dissociated_large_minor')),
     "SparseBaseline": ("Erdos142Fourier", ('balanced_uncertainty', 'half_energy_without_freeness')),
+    "SharpLength": ("Erdos142Ambient", ("endpoint_starts", "endpoint_count", "sharp_length_alternative", "sharp_length_iff")),
 }
 
 OFFICIAL = {
