@@ -53,3 +53,14 @@ At each retained center use the preceding local proof with its own prime 4m_L<p'
 For each scale, enlarging the sum over centers bounds the right-hand energy sum (apart from Cps) by the sum of |h(x)|² over x with L/4≤b(x)≤4L. Each x belongs to at most a fixed number of these enlarged dyadic shells. Thus sum_good m_L β_a³ ≤ C p s sum_x |h(x)|² ≤ C p s αN by Parseval. Combining the upper and lower bounds yields s ≥ c α²/(Q D⁹), as required.
 
 All Fourier transforms used here have 1/group-size normalization. The elementary window identities are numerically exercised in test_spectral_transfer.py; the numerical checks do not verify the theorem. The analytic proof uses the local diagonal progression count, finite Fourier inversion, Hölder, Parseval, and exact positivity of the Fejér polynomial. The earlier near-maximizer proof is kept to show the simpler argument in that special case.
+
+## Explicit constants for the finite statement
+
+One admissible pair of constants in the general-set version is the size assumption α²N≥10¹⁹ QD⁹ and the coefficient bound α²/(10²⁷ QD⁹). The following conservative calculation keeps the final statement entirely finite.
+
+Take B=10⁹QD⁹ and c₀=1/64. The size assumption gives α²N≥2³⁰B. The number of centers per dyadic scale is at most 6L, so their total is at most 12N. Since floor(L/B)≥L/(2B) on retained shells, the sum of inverse square roots of their window sizes over centers is at most 6sqrt(2B) sum_{L≤N} sqrt(L) <30sqrt(BN). The discarded mass is at most 8B + 12αN/64 + 30sqrt(32BN) < αN/2. Thus the weighted cubic lower bound is α³N²/(7200B). At a retained center the low-frequency oscillation is at most 36πα/10⁹ < β/20000. Using p'>4m, the local upper bound is
+
+    m β³ ≤ 20000³ · 2pm/(p')² · s sum_i w_i |h|²
+          ≤ 10¹² p s (1/m) sum_i w_i |h|².
+
+At most five dyadic L satisfy L/4≤b(x)≤4L. The total upper bound is therefore ≤5·10¹² p s αN ≤2·10¹³ s αN². Combining the two bounds gives s≥α²/(1.44·10¹⁷ B), which implies the stated, weaker rounded constant. No numerical optimization is intended.
