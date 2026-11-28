@@ -14,6 +14,10 @@
       "leanchecker": "passed",
       "sha256": "f29418e5146dab0f70e1416466f596b9e9b7a88209a3fc49718ab8e488a077d2"
     },
+    "ArcGeometry": {
+      "leanchecker": "passed",
+      "sha256": "88111edc9f08dfd27b54866d13e31589308fec2d725c7145590115188bf11998"
+    },
     "BalancedConjecture": {
       "axioms": {
         "LTS142.Exceptional.balanced_no_step": [
@@ -39,6 +43,58 @@
       },
       "leanchecker": "passed",
       "sha256": "f3906e2cd3d99fd814748bd36a03255a036b67859c19b8e949c47843a9ec7d65"
+    },
+    "BufferedRuler": {
+      "axioms": {
+        "LTS142.Coverage.buffered_confines": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Coverage.mask_card": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Coverage.slot_bounds": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Coverage.three_midpoint": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Coverage.window_card": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "0ad156d9ff313bfcbaea627c50c2aff14686f99e2ac7b46a3394eec708be0be4"
+    },
+    "CenteredCoverage": {
+      "axioms": {
+        "LTS142.Coverage.degree_extraction": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Coverage.fixed_multiplier": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Coverage.safe_multiplier_count": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "3ae17d9c02082703d36495a93a8c7787e4de7397589770be76a8a30ccd27a844"
     },
     "CyclicAlphabet": {
       "axioms": {
@@ -69,6 +125,14 @@
       "leanchecker": "passed",
       "sha256": "d74779680463322193931d3bd42d0397ab153c85d8969a82132edc94ba1944bf"
     },
+    "DensityConsequences": {
+      "leanchecker": "passed",
+      "sha256": "f4a242d598130827715ad9966f9c9335e0b8fdb9eb54602ed62d26e9f9f4a20b"
+    },
+    "DensityFree": {
+      "leanchecker": "passed",
+      "sha256": "017f5b1391fe3d055219a4d49b383a8e2fa35ba3f2046fcbf6d70054c0965f6f"
+    },
     "DirectConstants": {
       "leanchecker": "passed",
       "sha256": "7ca265c0f9875ff5032975c2b997da75452ca6e3e4286740eb7e90797099ef25"
@@ -80,6 +144,10 @@
     "DisjointSteps": {
       "leanchecker": "passed",
       "sha256": "b0086eb094fa82cb048a57f2063f58e4724f33aad138f818322cd3279cee65d1"
+    },
+    "DissociatedMinor": {
+      "leanchecker": "passed",
+      "sha256": "7c1f7a712265aa2a22af505b75ec7d19076b5b18eaa7d45b1432004a41773d6d"
     },
     "EnergyBand": {
       "axioms": {
@@ -112,6 +180,10 @@
       "leanchecker": "passed",
       "sha256": "8981478f13dd622e8cf537b6ef4c3dd2d4ffe01addaae41a09cdce427b3048e9"
     },
+    "EnergyTransfer": {
+      "leanchecker": "passed",
+      "sha256": "d45be47b1437f50356bebc93f255aed5cf0476de4c9ac392f7b07aaa2b9668fa"
+    },
     "ExceptionalDigit": {
       "axioms": {
         "LTS142.Exceptional.classify": [
@@ -128,6 +200,10 @@
       "leanchecker": "passed",
       "sha256": "29ade1cc30275b98cce15f7610b027e4d01a1281951493fe724dbb5e56b8cc48"
     },
+    "ExtremalSpectrum": {
+      "leanchecker": "passed",
+      "sha256": "d74806a36a0e4c8641f5f27081feb891c401bef0791d9bc20ba637626aaec272"
+    },
     "FiniteSpectrum": {
       "leanchecker": "passed",
       "sha256": "51977ab2b41f385a03298d90822bc23d564cbd902ce014308cea7c94476c73f9"
@@ -136,13 +212,25 @@
       "leanchecker": "passed",
       "sha256": "62f0a0987d49c5dbfd7b4f82a4f3dd4faba7ad545c676df06d0cda009567b5c3"
     },
+    "FourFreeEnergy": {
+      "leanchecker": "passed",
+      "sha256": "c5105a7538aa39f6b5ef2e48998003d0b756f1931b6ca35742f0ee26c3e98a18"
+    },
     "FourierSplit": {
       "leanchecker": "passed",
       "sha256": "a341924573b7aedaad9723e6bd3dcc32d41148891b6a5e933a0b60dfa552d562"
     },
+    "FrequencySpan": {
+      "leanchecker": "passed",
+      "sha256": "094b99fa46dcdcaef98e987efd1945fcd31f5add1293eeba28b9b09fbf98893b"
+    },
     "GlobalMass": {
       "leanchecker": "passed",
       "sha256": "df67a66a3cd69ea19765fdcfea6bb35c6c77912764e8cc0f342a29acfb1fff72"
+    },
+    "GradientComb": {
+      "leanchecker": "passed",
+      "sha256": "9220771c90ea814ca423d0a52cf79cb2abfcc8a8ce169a70e562036f4d93534e"
     },
     "IntervalConstruction": {
       "axioms": {
@@ -168,9 +256,17 @@
       "leanchecker": "passed",
       "sha256": "1164b280844a5b007477991749c88f59ca1fa07acb66c6429ab3aa1398f2a3af"
     },
+    "LongSpectrum": {
+      "leanchecker": "passed",
+      "sha256": "001a9e97b68194d282b0d90b457bdf1edbcbad9829d5fcebd8c69feedd42a981"
+    },
     "MajorOscillation": {
       "leanchecker": "passed",
       "sha256": "658ffd966a50d0e5fa1e6edd772fcb0c5662dab6dcddb67594aaa34471d01d06"
+    },
+    "MinorTail": {
+      "leanchecker": "passed",
+      "sha256": "12e0467820233658ce4a88cfa5b0ca0ffd74bc9d5f44af3d4257cd1a211be9c1"
     },
     "ModelCloseness": {
       "leanchecker": "passed",
@@ -179,6 +275,18 @@
     "ModulatedCount": {
       "leanchecker": "passed",
       "sha256": "343baba76bc0f21daaa0df5ef9bdd79d13f1f32179f16c64a43925f77f82263e"
+    },
+    "OfficialAllLengths": {
+      "leanchecker": "passed",
+      "sha256": "c8b0e35bd42fecc660b465bf5f3abb8f12870f73708ee2b533be5cb7a0f8dff8"
+    },
+    "OfficialMinor": {
+      "leanchecker": "passed",
+      "sha256": "f0ea58242f145f3c149ec9ce263775fa39e77a7056ec5148a8e05ff2cc63cfa2"
+    },
+    "OfficialRoth": {
+      "leanchecker": "passed",
+      "sha256": "6cfd6f4807bef51ec94e8e0714c67ea36e0656b66f4e95317ec5eb50e8e5fa1c"
     },
     "OptimizedConstruction": {
       "axioms": {
@@ -205,6 +313,14 @@
       "leanchecker": "passed",
       "sha256": "ffebeba95aa54376bf5d007682fec1ce5d8fc658306b4284702056d994a67c32"
     },
+    "PhaseFormula": {
+      "leanchecker": "passed",
+      "sha256": "65cd0f02abc90204cf771c615ec5bc952c8865186cefb38ac2550ac448e21634"
+    },
+    "PopularSteps": {
+      "leanchecker": "passed",
+      "sha256": "1ffed04028d298f02d42020307f2c38d684d818cea36bd6c07c36e579f5ae8ec"
+    },
     "ProgressionBridge": {
       "leanchecker": "passed",
       "sha256": "f3173023bb5a699320da123e199da33eabbf281bb54948eff1587605de7e6567"
@@ -228,6 +344,14 @@
       "leanchecker": "passed",
       "sha256": "e0df309bcbfb9b16202dfc21cf7b7d5ae8cb5537fb685624da35ff6fe9882428"
     },
+    "RothConsequence": {
+      "leanchecker": "passed",
+      "sha256": "25902af325faeb132c36aa8e75a86de94e99f221761da7e2c8c8b1c895b577a1"
+    },
+    "RunGradient": {
+      "leanchecker": "passed",
+      "sha256": "d088f763606fcf365d878e126660e335c69857f55bb5495c1dd9f185a9019987"
+    },
     "ScaleFacts": {
       "leanchecker": "passed",
       "sha256": "d5e77ff615f206c11c91661f078f6d2c5319ca59428ea2e7a4ddd492b3bf3dce"
@@ -235,6 +359,10 @@
     "ShortFrameCount": {
       "leanchecker": "passed",
       "sha256": "db9e91918b9702d2fdc8b4e4142b344a65b808ab72164b55ee02d7b6707a2f8c"
+    },
+    "SimultaneousComb": {
+      "leanchecker": "passed",
+      "sha256": "ab745632c33fb7a9eb03c26e056772797578832b9f6518fe784510951ecb88dd"
     },
     "SlowModes": {
       "leanchecker": "passed",
@@ -259,6 +387,10 @@
     "StepFibers": {
       "leanchecker": "passed",
       "sha256": "f16fcce2290b86a8de0b67e86ce0e5c1e97c032a659952d61c425b7f9285202e"
+    },
+    "StrideGrowth": {
+      "leanchecker": "passed",
+      "sha256": "48a6530a617c718026eca901aee7dd38aea5965886d6495539d96c0962636e64"
     },
     "ThreeLayerAlphabet": {
       "axioms": {
@@ -506,9 +638,49 @@
       "leanchecker": "passed",
       "sha256": "beb29afd6fcada08d293f20e269d142d690de764b6861969f47dfb26af9e0fa6"
     },
+    "UniformGrid": {
+      "leanchecker": "passed",
+      "sha256": "5231b081c73a4e8927650a79dfcc8d8f714a87447e2bc8e382745a56dafac4ec"
+    },
     "WindowAverage": {
       "leanchecker": "passed",
       "sha256": "c5fefc5b65772c779dc2d467d84ac120326794d69a562c27fc595b705ca1d17f"
+    },
+    "WindowCoverage": {
+      "axioms": {
+        "LTS142.Coverage.clipped_step": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Coverage.fixed_window": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Coverage.interval_cap": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Coverage.local_degree_window": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Coverage.simultaneous_windows": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Coverage.width_range": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "1b021ada0f0d94a36cfbd3e7cd1981fda9b797c8f6e62513c10e36a0a45b5fae"
     },
     "WindowEdges": {
       "leanchecker": "passed",
@@ -519,9 +691,11 @@
       "sha256": "1fc16f609aa3643c85f485818538b3c3343933ac41a1f4985a84728c439b8ceb"
     }
   },
-  "named_research_results": 62,
+  "named_research_results": 76,
   "research_modules": [
     "BalancedConjecture",
+    "BufferedRuler",
+    "CenteredCoverage",
     "CyclicAlphabet",
     "EnergyBand",
     "ExceptionalDigit",
@@ -536,6 +710,7 @@
     "ThreeLayerOptimized",
     "ThreeLayerRows",
     "ThreeLayerSeparation",
-    "TwoArcDigit"
+    "TwoArcDigit",
+    "WindowCoverage"
   ]
 }
