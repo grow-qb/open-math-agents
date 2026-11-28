@@ -1,0 +1,1465 @@
+{
+  "proof_commit": "835570e3a7037b21a00c257e4f278ae814c5dbf2",
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "official_ap_source_sha256": "62f0a0987d49c5dbfd7b4f82a4f3dd4faba7ad545c676df06d0cda009567b5c3",
+  "verification": "Each listed module compiled under the pinned compiler and was replayed by leanchecker. A fresh run built the 63 predecessor modules and the pinned official AP module. SharpLength was separately recompiled against copies of all 38 transitive campaign dependencies from that same fresh run. Each displayed list is the transitive #print axioms result.",
+  "module_count": 64,
+  "named_declaration_count": 229,
+  "modules": {
+    "LocalFrameNat": {
+      "sha256": "1164b280844a5b007477991749c88f59ca1fa07acb66c6429ab3aa1398f2a3af",
+      "axioms": {
+        "Erdos142LocalNat.weightedCount_le": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142LocalNat.model_lower": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142LocalNat.local_deficit": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "LocalCyclic": {
+      "sha256": "892885e2a78d2143bf91e3d8650ad19a0257cb30483201933636f7486cccaf61",
+      "axioms": {
+        "Erdos142LocalNat.cyclicCount_eq": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142LocalNat.cyclic_local_deficit": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142LocalNat.total_height": [
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "LocalNormalized": {
+      "sha256": "a77e5047dd767200ba5b2f1f4f2c4cf44f1a8edfb9b8b9c07c8ff7307e0fd636",
+      "axioms": {
+        "Erdos142LocalNat.normalized_local_deficit": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142LocalNat.normalized_local_alternative": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "AffineFrameTransfer": {
+      "sha256": "5cd1248d23ae4192a2372c6ee4ee38d861ade2ceff5fc135e84b151cca1df831",
+      "axioms": {
+        "Erdos142Frames.validCenter_iff": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Frames.centerAt_injective": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Frames.affine_progression": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Frames.step_bound": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Frames.lift_ambient_frame": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "WindowEdges": {
+      "sha256": "8f43a2fff4d4907891a477b6f7874dde85b43166d41dd4d5bc3cfcc5cb6a6bc8",
+      "axioms": {
+        "Erdos142LocalNat.edge_count": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142LocalNat.stable_interval": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "DirectModel": {
+      "sha256": "7b0a49573db6a1e54ff1f2191aa9dc791f8aec3fe7c0995c6ea6039a75338b57",
+      "axioms": {
+        "Erdos142Direct.product_lower": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Direct.cubic_sum_lower": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Direct.model_sum_lower": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Direct.boundary_budget": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Direct.model_average_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "DirectConstants": {
+      "sha256": "7ca265c0f9875ff5032975c2b997da75452ca6e3e4286740eb7e90797099ef25",
+      "axioms": {
+        "Erdos142Direct.quantitative_count_of_small": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "SpectralEstimate": {
+      "sha256": "6c2e0478a9c04e965c196775b5a371dca14d3f1bdae2149fffd2a42a77b2beea",
+      "axioms": {
+        "Erdos142Fourier.pair_energy": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Fourier.modulated_sup_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "GlobalMass": {
+      "sha256": "df67a66a3cd69ea19765fdcfea6bb35c6c77912764e8cc0f342a29acfb1fff72",
+      "axioms": {
+        "Erdos142Direct.ind_nonneg": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Direct.sum_ind": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Direct.balanced_masses": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Direct.indicator_energy": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "ArcCard": {
+      "sha256": "f29418e5146dab0f70e1416466f596b9e9b7a88209a3fc49718ab8e488a077d2",
+      "axioms": {
+        "Erdos142Arcs.ball_card": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Arcs.modes_card": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Arcs.mem_ball_iff": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Arcs.floor_window": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Arcs.ambient_modes_card": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "FiniteSpectrum": {
+      "sha256": "51977ab2b41f385a03298d90822bc23d564cbd902ce014308cea7c94476c73f9",
+      "axioms": {
+        "Erdos142Fourier.inversion": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Fourier.energy": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Fourier.parseval": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Fourier.wave_sub": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Fourier.wave_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "ModulatedCount": {
+      "sha256": "343baba76bc0f21daaa0df5ef9bdd79d13f1f32179f16c64a43925f77f82263e",
+      "axioms": {
+        "Erdos142Fourier.phase_modes": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Fourier.phase_waves": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Fourier.phase_fourier": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "PairKernel": {
+      "sha256": "ffebeba95aa54376bf5d007682fec1ce5d8fc658306b4284702056d994a67c32",
+      "axioms": {
+        "Erdos142Fourier.pair_phase": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Fourier.power_total": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Fourier.sampled_wave": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Fourier.sampled_wave_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Fourier.pair_fourier": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "SpectralChange": {
+      "sha256": "9ac6bd9596584c37e2b1a2b5ca7a7adcf2f81884ecfc7f7c542e8c5f33e7183f",
+      "axioms": {
+        "Erdos142Fourier.spectral_change": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Fourier.middle_apply": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Fourier.pair_waves": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Fourier.pair_change": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "FourierSplit": {
+      "sha256": "a341924573b7aedaad9723e6bd3dcc32d41148891b6a5e933a0b60dfa552d562",
+      "axioms": {
+        "Erdos142Fourier.split_wave": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Fourier.hat_conj": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Fourier.real_wave": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Fourier.real_low": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Fourier.hat_l1": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Fourier.high_energy": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Fourier.model_energy": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Fourier.modes_neg": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "SlowModes": {
+      "sha256": "5b677433809091ae7f5320869ef997b18f7f489ddf0f389428938b7ccd07af79",
+      "axioms": {
+        "Erdos142Fourier.char_nat_variation": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Fourier.char_neg_distance": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Fourier.char_int_variation": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Fourier.char_difference": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Fourier.ball_variation": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Fourier.major_generator": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "MajorOscillation": {
+      "sha256": "658ffd966a50d0e5fa1e6edd772fcb0c5662dab6dcddb67594aaa34471d01d06",
+      "axioms": {
+        "Erdos142Fourier.low_as_sum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Fourier.stride_variation": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Fourier.oscillation_constants": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Fourier.small_residual_constants": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "WindowAverage": {
+      "sha256": "c5fefc5b65772c779dc2d467d84ac120326794d69a562c27fc595b705ca1d17f",
+      "axioms": {
+        "Erdos142Window.average_nonneg": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Window.average_sum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Window.close_to_average": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Window.window_residual": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Window.pair_model_lower": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalWindow": {
+      "sha256": "e0a35feb11eb3cbd2fd3a35eca0805702d3be0586cc0a52c7415e2f0f0fd1c37",
+      "axioms": {
+        "Erdos142Window.card_lift": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Window.card_interval": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Window.card_bad": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Window.interval_pred": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Window.stable_baseline": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "ShortFrameCount": {
+      "sha256": "db9e91918b9702d2fdc8b4e4142b344a65b808ab72164b55ee02d7b6707a2f8c",
+      "axioms": {
+        "Erdos142Window.grid_injective": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Window.diagonal_card": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Window.index_abs": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Window.grid_frame_mem": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Window.pair_occupancy_budget": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "ScaleFacts": {
+      "sha256": "d5e77ff615f206c11c91661f078f6d2c5319ca59428ea2e7a4ddd492b3bf3dce",
+      "axioms": {
+        "Erdos142Window.stride_pos": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Window.dvd_stride": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Window.scales": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Window.small_indices": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Window.bad_fraction": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "StandardPhase": {
+      "sha256": "079b4957d31239f62410e3b765253303f730bcb046b1d98af625478b0a261b7d",
+      "axioms": {
+        "Erdos142Fourier.eNat_add": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Fourier.eNat_mod": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Fourier.canonical_zero": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Fourier.canonical_add": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Fourier.canonical_norm": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Fourier.canonical_conj": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Fourier.canonical_orth": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Fourier.generator_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "WindowVariation": {
+      "sha256": "1fc16f609aa3643c85f485818538b3c3343933ac41a1f4985a84728c439b8ceb",
+      "axioms": {
+        "Erdos142Window.grid_shift": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Window.window_oscillation": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Window.baseline_grid": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "ModelCloseness": {
+      "sha256": "cdd9983c697828a19c259cd58533bbe1b193e894b6bd59cb820fa9d1de92cfd3",
+      "axioms": {
+        "Erdos142Window.smooth_close": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "SpectralModel": {
+      "sha256": "4e2419912cc11efdc13b06e0141fdddecebbcbe1a1c7098eb95de91c11bb0630",
+      "axioms": {
+        "Erdos142Fourier.coeff_bounds": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Fourier.split_model_ident": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "RealFrameBounds": {
+      "sha256": "e0df309bcbfb9b16202dfc21cf7b7d5ae8cb5537fb685624da35ff6fe9882428",
+      "axioms": {
+        "Erdos142Window.realFrames_cast": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Window.model_change": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Window.divide_frame_budgets": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "AmbientAlternative": {
+      "sha256": "2aa6cb85a2d8ec03208f967242978624512411cb19408659e581b7f309cc5588",
+      "axioms": {
+        "Erdos142Ambient.count_of_no_witness": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.density_facts": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.quantitative_alternative": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.original_quantitative_alternative": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "ArcGeometry": {
+      "sha256": "88111edc9f08dfd27b54866d13e31589308fec2d725c7145590115188bf11998",
+      "axioms": {
+        "Erdos142Arcs.mem_modes_iff": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Arcs.rem_distance": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Arcs.rem_attained": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Arcs.outside_iff_distance": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "PhaseFormula": {
+      "sha256": "65cd0f02abc90204cf771c615ec5bc952c8865186cefb38ac2550ac448e21634",
+      "axioms": {
+        "Erdos142Ambient.signed_phase": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.intervalFourier_eq": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.witness_iff_explicit": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "StepBarrier": {
+      "sha256": "1fdf2b38a5aae13c0c6028442f413c9e0d446ecde5f8aa5fff0c43320403c39b",
+      "axioms": {
+        "Erdos142Ambient.full_density": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.full_no_witness": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.step_cost": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.no_frames_below_step": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.full_interval_obstruction": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "StepFibers": {
+      "sha256": "f16fcce2290b86a8de0b67e86ce0e5c1e97c032a659952d61c425b7f9285202e",
+      "axioms": {
+        "Erdos142Ambient.framePair_injective": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.shortPairs_eq_image": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.shortPairs_card": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "DisjointSteps": {
+      "sha256": "b0086eb094fa82cb048a57f2063f58e4724f33aad138f818322cd3279cee65d1",
+      "axioms": {
+        "Erdos142Ambient.frame_vertex_mem": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.same_step_matching": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.three_mul_starts_le": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "PopularSteps": {
+      "sha256": "1ffed04028d298f02d42020307f2c38d684d818cea36bd6c07c36e579f5ae8ec",
+      "axioms": {
+        "Erdos142Ambient.sum_starts_budget": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.count_yields_many": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.matching_alternative": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "FullIntervalCount": {
+      "sha256": "dfc057fac7889a37a66db56f8ec14690f4de0e3c28844b32c9afb3c7913e951b",
+      "axioms": {
+        "Erdos142Ambient.starts_full": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.shortPairs_upper": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.full_exact_count": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "DeleteStability": {
+      "sha256": "fa641b8d3c764a703eca9b448e23d7c3c6c402976bba797cdc21a46484b8d584",
+      "axioms": {
+        "Erdos142Ambient.hat_sub": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.ind_sdiff": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.balanced_delete_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.density_delete": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.interval_delete_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "RobustAlternative": {
+      "sha256": "f518d0d33dc81d91ce72fbe73d9bb49b3bd86da4ab0586ec8e454f4df73a6c36",
+      "axioms": {
+        "Erdos142Ambient.deletion_scales": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.deletion_amplitude": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.witness_of_small_cover": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "RestrictedPacking": {
+      "sha256": "dbfa5603310053adbe9b48baa8ad18c051d0a10622c13d87b94b466f0fb2d604",
+      "axioms": {
+        "Erdos142Ambient.fiber_iff": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.packing_residue": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.packing_alternative": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "RothConsequence": {
+      "sha256": "25902af325faeb132c36aa8e75a86de94e99f221761da7e2c8c8b1c895b577a1",
+      "axioms": {
+        "Erdos142Ambient.no_short_triples": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.density_pos_of_size": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.three_free_spectrum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.interval_extremizer": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "StrideGrowth": {
+      "sha256": "48a6530a617c718026eca901aee7dd38aea5965886d6495539d96c0962636e64",
+      "axioms": {
+        "Erdos142Window.stride_dvd_of_all": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Window.stride_dvd_primorial_half": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Window.stride_le_four_pow_double": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Window.stride_loss_le_pow": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "ExtremalSpectrum": {
+      "sha256": "d74806a36a0e4c8641f5f27081feb891c401bef0791d9bc20ba637626aaec272",
+      "axioms": {
+        "Erdos142Ambient.logarithmic_budget": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.half_max_size": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.half_max_spectrum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.ambient_prime": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "ExactRotation": {
+      "sha256": "ab91c168ef8d255f1b1c694a4339f61bc5066ef755a777bcd63c5fd4d51be52a",
+      "axioms": {
+        "Erdos142Ambient.near_grid_iff": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "GridLabel": {
+      "sha256": "f21287a99a6d5033ae44cbd57aefcd0447ca0ac79c28ae54320c27e64a491083",
+      "axioms": {
+        "Erdos142Ambient.cell_identity": [
+          "propext"
+        ],
+        "Erdos142Ambient.cell_lt": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.cell_midpoint": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.same_label_step": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "GridPalette": {
+      "sha256": "713c8040190a1c23b4dd02125f602c65738b5811fc64705a597284072d71a27b",
+      "axioms": {
+        "Erdos142Ambient.doubled_palette_rigid": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.grid_extract": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "GridObstruction": {
+      "sha256": "36e058e2916d7b5e0271db6eafa4b184846c6cd9269860069bc90247883fefa6",
+      "axioms": {
+        "Erdos142Ambient.grid_residue_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.restricted_deletion_obstruction": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.restricted_linear_matching": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "PaletteBudget": {
+      "sha256": "935b68d7e0588e8d20bfe85f67aa2991de746b442f5019f6479780ad4211dd45",
+      "axioms": {
+        "Erdos142Ambient.explicit_palette_budget": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.explicit_grid_matching": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "EnergyTransfer": {
+      "sha256": "d45be47b1437f50356bebc93f255aed5cf0476de4c9ac392f7b07aaa2b9668fa",
+      "axioms": {
+        "Erdos142Window.model_shift": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Window.square_edge_budget": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Window.residual_energy": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Window.translation_defect": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Window.triple_of_defect": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "UniformGrid": {
+      "sha256": "5231b081c73a4e8927650a79dfcc8d8f714a87447e2bc8e382745a56dafac4ec",
+      "axioms": {
+        "Erdos142Ambient.lift_starts_sum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.rich_if_no_witness": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "DensityFree": {
+      "sha256": "017f5b1391fe3d055219a4d49b383a8e2fa35ba3f2046fcbf6d70054c0965f6f",
+      "axioms": {
+        "Erdos142Ambient.size_free_count": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.sparse_energy_budget": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.density_free_alternative": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "DensityConsequences": {
+      "sha256": "f4a242d598130827715ad9966f9c9335e0b8fdb9eb54602ed62d26e9f9f4a20b",
+      "axioms": {
+        "Erdos142Ambient.geometry_facts": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.size_free_three_spectrum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.size_free_logarithmic": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.four_free_noise_floor": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "GradientComb": {
+      "sha256": "9220771c90ea814ca423d0a52cf79cb2abfcc8a8ce169a70e562036f4d93534e",
+      "axioms": {
+        "Erdos142Fourier.wave_gradient": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Fourier.gradient_energy": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Fourier.gradient_upper_at": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Fourier.gradient_upper": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Window.four_run_gradient": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Window.interval_shift_energy": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "FourFreeEnergy": {
+      "sha256": "c5105a7538aa39f6b5ef2e48998003d0b756f1931b6ca35742f0ee26c3e98a18",
+      "axioms": {
+        "Erdos142Ambient.four_free_band": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.four_free_comb": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.four_free_minor_energy": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "SimultaneousComb": {
+      "sha256": "ab745632c33fb7a9eb03c26e056772797578832b9f6518fe784510951ecb88dd",
+      "axioms": {
+        "Erdos142Ambient.ball_neg": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.same_bucket_close": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.fit_box": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.fit_frequency_set": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.four_free_beyond_any": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "RunGradient": {
+      "sha256": "d088f763606fcf365d878e126660e335c69857f55bb5495c1dd9f185a9019987",
+      "axioms": {
+        "Erdos142Window.run_gradient": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "LongSpectrum": {
+      "sha256": "001a9e97b68194d282b0d90b457bdf1edbcbad9829d5fcebd8c69feedd42a981",
+      "axioms": {
+        "Erdos142Ambient.run_band": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.beyond_any_length": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "FrequencySpan": {
+      "sha256": "094b99fa46dcdcaef98e987efd1945fcd31f5add1293eeba28b9b09fbf98893b",
+      "axioms": {
+        "Erdos142Ambient.word_variation": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.span_variation": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.small_phase_of_ball": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.fit_stride_span": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "MinorTail": {
+      "sha256": "12e0467820233658ce4a88cfa5b0ca0ffd74bc9d5f44af3d4257cd1a211be9c1",
+      "axioms": {
+        "Erdos142Ambient.minor_tail_span": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.generator_in_span": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.escape_large_minor": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.many_minor_frequencies": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "DissociatedMinor": {
+      "sha256": "7c1f7a712265aa2a22af505b75ec7d19076b5b18eaa7d45b1432004a41773d6d",
+      "axioms": {
+        "Erdos142Ambient.signed_sum_word": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.addSpan_word": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.dissociated_large_minor": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "SparseBaseline": {
+      "sha256": "403fd97cc559177fc86895afa1735d930dc7f764e54b859e59ed59c7f76c6889",
+      "axioms": {
+        "Erdos142Fourier.balanced_uncertainty": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Fourier.half_energy_without_freeness": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "SharpLength": {
+      "sha256": "6c05c116d37d32a47c17bffae995e94e5d5e72cb64d01b61c5c8238ec7c038be",
+      "axioms": {
+        "Erdos142Ambient.endpoint_starts": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.endpoint_count": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.sharp_length_alternative": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.sharp_length_iff": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "ProgressionBridge": {
+      "sha256": "f3173023bb5a699320da123e199da33eabbf281bb54948eff1587605de7e6567",
+      "axioms": {
+        "Erdos142Ambient.official_free_iff": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.official_four_free": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "OfficialRoth": {
+      "sha256": "6cfd6f4807bef51ec94e8e0714c67ea36e0656b66f4e95317ec5eb50e8e5fa1c",
+      "axioms": {
+        "Erdos142Ambient.official_three_free": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.roth_interval_eq": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.official_r3_eq": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.official_matching_alternative": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "OfficialConsequences": {
+      "sha256": "e805d1a02e416fd50bf1402cd102a6ec74a5d3ccffd046592d4628c2d69c2f14",
+      "axioms": {
+        "Erdos142Ambient.official_half_max_spectrum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.official_max_spectrum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.official_grid_obstruction": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.comparison_of_small_packing": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "OfficialAllLengths": {
+      "sha256": "c8b0e35bd42fecc660b465bf5f3abb8f12870f73708ee2b533be5cb7a0f8dff8",
+      "axioms": {
+        "Erdos142Ambient.official_spectral_tail": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "OfficialMinor": {
+      "sha256": "f0ea58242f145f3c149ec9ce263775fa39e77a7056ec5148a8e05ff2cc63cfa2",
+      "axioms": {
+        "Erdos142Ambient.official_extremizer": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.minor_log_budget": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos142Ambient.official_extremal_minor": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    }
+  }
+}

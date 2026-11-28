@@ -2,6 +2,8 @@
 
 The full local, ambient and density-free alternatives are proved. The all-length spectral tail theorem for the official progression-free predicate is in OfficialAllLengths.lean, with a proof guide in spectral-tails.md. The exact necessary and sufficient length is proved in SharpLength.lean. Start with sharp-length.md. The reproducible checks use Lean 4.33.1, Mathlib commit 0df444a360eaa60ab8c11dca51a86af692955474, and the three axioms propext, Classical.choice and Quot.sound. To replay the extremizer adapters as well, give the source root of Formal Conjectures commit 9097e2f90e66d2f6244209cb1c07f7120d17ec53. The script checks the SHA-256 of its actual progression definitions before compilation.
 
+The machine-readable verification-evidence.json records the source SHA-256 and transitive axiom report for 229 named declarations across 64 campaign modules at proof commit 835570e3. The pinned official AP definition module was replayed in addition.
+
     python3 replay_local_count.py /path/to/mathlib --formal-conjectures /path/to/formal-conjectures
 
 With a prepared pinned Mathlib checkout and its lean, leanchecker and lake on PATH, the script creates a fresh output directory. Use --extensions for the research theorems without the official adapters, or --ambient for the initial complete dichotomy and its short-step decomposition. The simultaneous rank and major-arc exclusion, the exact extremizer application, and the automatic sparse-set baseline are described in dissociated-minor-frequencies.md. Mathlib.Combinatorics.Additive.Dissociation is required for the rank theorem. Historical verification milestones follow below.
