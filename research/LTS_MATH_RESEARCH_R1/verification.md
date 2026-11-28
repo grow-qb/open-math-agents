@@ -4,7 +4,7 @@ The full local, ambient and density-free alternatives are proved. The all-length
 
     python3 replay_local_count.py /path/to/mathlib --formal-conjectures /path/to/formal-conjectures
 
-With a prepared pinned Mathlib checkout and its lean, leanchecker and lake on PATH, the script creates a fresh output directory. Use --extensions for the research theorems without the official adapters, or --ambient for the initial complete dichotomy and its short-step decomposition. Historical verification milestones follow below.
+With a prepared pinned Mathlib checkout and its lean, leanchecker and lake on PATH, the script creates a fresh output directory. Use --extensions for the research theorems without the official adapters, or --ambient for the initial complete dichotomy and its short-step decomposition. The simultaneous rank and major-arc exclusion, the exact extremizer application, and the automatic sparse-set baseline are described in dissociated-minor-frequencies.md. Mathlib.Combinatorics.Additive.Dissociation is required for the rank theorem. Historical verification milestones follow below.
 
 
 The assigned statements, respectively the sparse cyclic progression threshold and the exact asymptotic for r₃, remain open in this campaign. All uploaded files are research supplements.

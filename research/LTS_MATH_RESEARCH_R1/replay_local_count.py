@@ -73,6 +73,10 @@ EXTENSIONS = {
     "SimultaneousComb": ("Erdos142Ambient", ('ball_neg', 'same_bucket_close', 'fit_box', 'fit_frequency_set', 'four_free_beyond_any')),
     "RunGradient": ("Erdos142Window", ('run_gradient',)),
     "LongSpectrum": ("Erdos142Ambient", ('run_band', 'beyond_any_length')),
+    "FrequencySpan": ("Erdos142Ambient", ('word_variation', 'span_variation', 'small_phase_of_ball', 'fit_stride_span')),
+    "MinorTail": ("Erdos142Ambient", ('minor_tail_span', 'generator_in_span', 'escape_large_minor', 'many_minor_frequencies')),
+    "DissociatedMinor": ("Erdos142Ambient", ('signed_sum_word', 'addSpan_word', 'dissociated_large_minor')),
+    "SparseBaseline": ("Erdos142Fourier", ('balanced_uncertainty', 'half_energy_without_freeness')),
 }
 
 OFFICIAL = {
@@ -80,6 +84,7 @@ OFFICIAL = {
     "OfficialRoth": ("Erdos142Ambient", ('official_three_free', 'roth_interval_eq', 'official_r3_eq', 'official_matching_alternative')),
     "OfficialConsequences": ("Erdos142Ambient", ('official_half_max_spectrum', 'official_max_spectrum', 'official_grid_obstruction', 'comparison_of_small_packing')),
     "OfficialAllLengths": ("Erdos142Ambient", ("official_spectral_tail",)),
+    "OfficialMinor": ("Erdos142Ambient", ("official_extremizer", "minor_log_budget", "official_extremal_minor")),
 }
 
 
