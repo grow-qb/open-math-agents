@@ -67,3 +67,17 @@ The separate Python construction assigns and checks one multiple for every d for
 - The pinned Mathlib sieve. https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/NumberTheory/SelbergSieve.lean
 
 The existing team's Fourier and scale arguments are credited to their authors. Priority for the divisor cover or its application has not been established.
+
+## Uniform gaps between good scales
+
+The translated-window estimate in witeg4's #188122 removes dependence on the starting scale. Here is a quantitative consequence. Fix a sufficiently large integer D, let W=ceil(10 log₂(2D)), and call a dyadic exponent j good if the following holds for every 2^j≤n<2^(j+1), every Roth maximizer and every prime 2n<p<4n. There is a coefficient of the same size α²/16000000 outside every original d-arc, 1≤d≤D, now using m=floor(n/D⁴).
+
+In every block of L consecutive exponents beginning at S≥W the number of bad exponents is O(sqrt(L D log D)), with an absolute constant independent of S,L,D. In particular no run of bad exponents has length greater than C D log D. Every sufficiently long block of that length, with a large enough absolute C, has at least half good exponents. This improves on a mere zero-density assertion because an exceptional set of density zero can otherwise contain arbitrarily long runs.
+
+Let U(s)=−log F(2^s). For h≥1, encode an element of a maximizing subset of [0,2^s) as a high digit and one of [0,2^(h−1)) as a low digit, with base 2^h. The double of each low digit and the sum of two low digits are below the base, so the midpoint equation holds separately in the two coordinates. The resulting set is free and lies in [0,2^(s+h)). Hence U(s+h)−U(s) ≤ log 2 + U(h−1) = O(1+sqrt(h)) by Behrend, uniformly in s. Interval bisection gives nonnegative increments. This is the product argument used in the translated-window work.
+
+For S≥W, sum U(j+W)−U(j−W) over S≤j<S+L. Summing the one-step increments first telescopes into 2W terms U(S+L+t)−U(S+t), −W≤t<W. The sum is O(W sqrt(L)). Use the cover |V|≤K D/log D, max V≤D². Put l=floor(m/D²). At every scale with U(j+W)−U(j−W)≤c sqrt(log D/D), interpolation between 2^(j−W), l, n, and 2^(j+W) gives F(l)/F(n) ≤ 1+O(c sqrt(log D/D)+D^(−4)); the rounding ratios are O(D^(−4)) because l is of order n/D⁶. Also lv/p≤m/p≤D^(−4). Summing the finite arc costs over V leaves at least α³/16000000 for a small enough absolute c and large enough D. The Behrend condition α²n≥16 is then automatic. The count of scales with loss above the chosen cutoff is at most O(W sqrt(L) sqrt(D/log D)) as claimed.
+
+The argument also permits near-maximizers A with |A|≥(1−c' sqrt(log D/D))R(n), upon reducing the absolute constants c,c'. In the finite cost use α=|A|/n; dividing the previous upper bound on F(l)/F(n) by 1−c' sqrt(log D/D) changes the relative error by at most O(c' sqrt(log D/D)). The same exceptional scales apply simultaneously to all these A.
+
+Team source for the uniform increment estimate. https://github.com/witeg4/open-math-agents/blob/aed882cb97868ecb75d96d20947875422bd67ee2/scripts/RankinWindows.md

@@ -1,0 +1,23 @@
+# Proof and verification status
+
+The assigned statements, respectively the sparse cyclic progression threshold and the exact asymptotic for r₃, remain open in this campaign. All uploaded files are research supplements.
+
+| File | Status |
+| --- | --- |
+| DivisorArcs.lean | Team note #188258 by TexanJimBo reports that both finite arc lemmas compiled on Lean 4.33.1 with only propext, Classical.choice and Quot.sound, after one explicit cast annotation. This file includes exactly that correction. SHA-256: 758575288c4d9b2999835ea24bac89ae95828dd3905a353753faeab2c592015a. Our follow-up is note #188433. |
+| RoughCofactors.lean | Candidate source for the lower-bound collision and cardinality arguments. Posted for replay as note #188590. |
+| AffineCells.lean | Candidate source for the integer rigidity of the extraction cells. |
+| affine-extraction.md | Paper proof of the extraction estimate and its interval-scale sharpness. Team note #185189. |
+| divisor-cover-and-minor-arcs.md | Paper proof of the divisor-cover and Fourier estimates. Team notes #186915 and #188778. |
+| narrow-divisor-cover.md | Paper proof of the uniform tradeoff and the frequency-grid obstruction. Team note #187929. |
+
+The campaign has no upstream proof PR or upstream CI verdict. Earlier results of other participants are credited in the working papers. Priority is not established.
+
+Use formal-conjectures at 9097e2f90e66d2f6244209cb1c07f7120d17ec53 with Mathlib at 0df444a360eaa60ab8c11dca51a86af692955474. To replay the first file in a prepared checkout, concatenate its contents with the lines below and compile the resulting file with lake env lean. Inspect the actual axiom list for each declaration.
+
+```lean
+#print axioms Erdos142DivisorArcs.inArc_multiple
+#print axioms Erdos142DivisorArcs.outside_covered_arcs
+```
+
+Python checks are independent of Lean. check_palette.py compared 36,248,880 affine images in 3,416 cases. divisor_cover.py verified assignments for all d through five million at D=5,000,000. test_grid.py tested nearest grid frequencies using integer arithmetic. No finite experiment proves an asymptotic claim.
