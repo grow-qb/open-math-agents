@@ -45,3 +45,7 @@ LEAN_PATH="$out" leanchecker -v LocalFrameNat
 printf '%s\n' 'import LocalFrameNat' '#print axioms Erdos142LocalNat.weightedCount_le' '#print axioms Erdos142LocalNat.model_lower' '#print axioms Erdos142LocalNat.local_deficit' > "$out/Audit.lean"
 LEAN_PATH="$out" lean "$out/Audit.lean"
 ```
+
+LocalCyclic.lean proves equality of the full cyclic congruence sum and the integer endpoint sum for p>4m, for every occupancy A. It removes wraparound by comparing representatives only on the nonzero support. It also proves that triangular heights sum to m². The pinned compiler and leanchecker replay passed. cyclicCount_eq and cyclic_local_deficit use the three allowed axioms. total_height uses propext and Quot.sound. Build LocalFrameNat first, then use its output directory in LEAN_PATH when compiling LocalCyclic.
+
+AffineFrameTransfer.lean gives an explicit bijective parametrization by Fin (2m−1−2|e|), with truncating natural subtraction, of centers containing a fixed ordered frame of signed step Qe, for nonzero Q. It also proves that 2N<p lifts the ambient congruences to the same signed integer step for endpoints in [0,N] and |Qe|≤N. Each named declaration was audited directly on Lean 4.33.1 and the compiled module replayed by leanchecker.
