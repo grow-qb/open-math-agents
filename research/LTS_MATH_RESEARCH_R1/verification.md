@@ -21,3 +21,7 @@ Use formal-conjectures at 9097e2f90e66d2f6244209cb1c07f7120d17ec53 with Mathlib 
 ```
 
 Python checks are independent of Lean. check_palette.py compared 36,248,880 affine images in 3,416 cases. divisor_cover.py verified assignments for all d through five million at D=5,000,000. test_grid.py tested nearest grid frequencies using integer arithmetic. No finite experiment proves an asymptotic claim.
+
+The later notes in divisor-cover-and-minor-arcs.md give an all-length localized alternative. The separate all-lengths-spectrum.md gives an all-length ambient estimate with an exponential-in-D loss and includes a dyadic argument for general three-term-free sets. These remain paper arguments.
+
+For an already prepared pinned checkout, replay_lemmas.py checks the two dependency revisions, Lean version and individual axiom lists. For example, run `python3 replay_lemmas.py /path/to/formal-conjectures --module DivisorArcs`. It installs nothing.

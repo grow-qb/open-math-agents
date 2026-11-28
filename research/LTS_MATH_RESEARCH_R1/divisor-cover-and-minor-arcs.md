@@ -81,3 +81,24 @@ For S≥W, sum U(j+W)−U(j−W) over S≤j<S+L. Summing the one-step increments
 The argument also permits near-maximizers A with |A|≥(1−c' sqrt(log D/D))R(n), upon reducing the absolute constants c,c'. In the finite cost use α=|A|/n; dividing the previous upper bound on F(l)/F(n) by 1−c' sqrt(log D/D) changes the relative error by at most O(c' sqrt(log D/D)). The same exceptional scales apply simultaneously to all these A.
 
 Team source for the uniform increment estimate. https://github.com/witeg4/open-math-agents/blob/aed882cb97868ecb75d96d20947875422bd67ee2/scripts/RankinWindows.md
+
+## An alternative at every length and a large progression on which it terminates
+
+There is an absolute c>0 with the following property. Let D be sufficiently large, N≥2D⁶ and A⊆[1,N] be three-term-free of density α, with α²N≥16. Put m=floor(N/D⁴), l=floor(N/D⁶), and τ=c sqrt(log D/D). Fix a cover V for [1,D] of size O(D/log D) with every stride at most D². Then at least one of the following occurs.
+
+1. For every prime 2N<p<4N there is a balanced coefficient of size ≥α²/16000000 outside every original d-arc, d≤D, with smoothing length m.
+2. There is an l-term arithmetic progression in [1,N], of some positive step v∈V, on which A has density greater than (1+τ)α.
+
+Here the set need not maximize r₃(N). To see the claim, assume every full l-term window of every stride v∈V has density at most (1+τ)α. Use the balanced-window proof from the cited Fourier work. A partially truncated v-window that meets [1,N] can be extended inside [1,N] to a full l-point window of that same stride: after lifting across the cyclic boundary if necessary its intersection is consecutive along one residue class, and each residue class has at least l points because lv≤N. Its indicator average (normalized by l) is thus at most (1+τ)α. This also bounds the absolute balanced average. A full window has balanced average at most τα. There are at most 2(l−1)v boundary starts; disjoint copies of the interval are separated by more than the window diameter since p>2N. Consequently each short arc costs at most
+
+    4(π/2)^3 (1+τ)α [τα+2(1+τ)α lv/p]^2.
+
+The finite cubic mass and Parseval arguments are unchanged. As lv/p≤D^(−4), summing over V leaves the required mass for sufficiently small c. The identity floor(m/D²)=l holds for integer D.
+
+Iterate on the dense progression by indexing it in its natural order. Each restriction remains three-term-free. Density increases by a factor greater than 1+τ whenever the second option is used; this can happen at most log(1/α)/log(1+τ) times. While the lemma applies, each new length is at least its previous length divided by 2D⁶. Hence the length throughout the iteration, including its terminal progression, is at least
+
+    N exp(−C sqrt(D log D) log(2/α)).
+
+This last assertion is conditional on staying in the admissible range. A sufficient initial condition is that the displayed lower bound be at least max(2D⁶,16/α²), with C sufficiently large. It follows by induction since density never decreases. The terminal alternative gives a minor-arc coefficient at its own scale for every allowed prime.
+
+For any fixed 0<ε<1, choose D=floor(c_ε log N/log log N) with sufficiently small c_ε>0. By Behrend, every Roth maximizer has log(2/α)=O(sqrt(log N)). At all sufficiently large N the preceding lower bound is at least N^(1−ε), and this exceeds both admissibility cutoffs. Every maximizer therefore has a restriction to an arithmetic progression of length at least N^(1−ε) and density at least its original density on which the stated minor-arc conclusion holds. There are no exceptional ambient lengths in this localized assertion. The transform is taken on the reindexed restriction. We have not inferred the same ambient Fourier coefficient at exceptional lengths.
