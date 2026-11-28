@@ -20,7 +20,7 @@ theorem inArc_multiple {m l d h : ℕ} {θ : ℝ}
   simp only [Nat.cast_mul, Int.cast_mul, Int.cast_natCast]
   have hr : (d : ℝ) * h * θ - (a : ℝ) * h =
       ((d : ℝ) * θ - (a : ℝ)) * h := by ring
-  rw [hr, abs_mul, abs_of_nonneg (Nat.cast_nonneg h)]
+  rw [hr, abs_mul, abs_of_nonneg (Nat.cast_nonneg (α := ℝ) h)]
   have hscale' : (l : ℝ) * h ≤ m := by exact_mod_cast hscale
   calc
     2 * (l : ℝ) * (|(d : ℝ) * θ - (a : ℝ)| * h) =
