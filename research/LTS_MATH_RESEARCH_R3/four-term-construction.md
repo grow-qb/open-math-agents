@@ -13,3 +13,13 @@ TwoArcDigit.lean proves this statement for every positive odd modulus. Its indep
 To see the geometry, each second difference is 0 or ±P. Parity and the two interval bounds imply that either both second differences vanish and the outer bit sum equals the inner bit sum, or the two outer bits are 1 and the two inner bits are 0. In the first case the difference of quadratic energies is 4(y−x)². In the second the endpoint surcharge dominates the possible changes of the squared lifts. For odd P divisible by nine the even and odd pieces have P/3 and 2P/9 elements, respectively.
 
 The proposed interval construction uses integer positions n mapped to the residues Bⁱn+tᵢ modulo P=Bᵈ, where B is an odd multiple of nine. Independent coordinate shifts and a single energy band give a candidate lower bound for the real four-term extremal function. The digit inequality is the verified part of this first checkpoint. We will record separately the verification of the passage to the integer interval and the optimization. The same-frequency and sphere methods have classical precedents. [O’Bryant](https://arxiv.org/abs/0811.3057) · [Elsholtz and Pach](https://arxiv.org/abs/1903.08266) · [Elsholtz, Hunter, Proske and Sauermann](https://arxiv.org/abs/2406.12290)
+
+## Finite interval theorem
+
+Write r₄(N) for the pinned `Set.IsAPOfLengthFree.maxCard 4 N`. For every b,d,N ≥ 0, put B=18b+9 and n=d+1. For all N≤Bⁿ we have
+```
+N 5ⁿ ≤ 9ⁿ (8nB²+1) r₄(N).
+```
+The two-arc alphabet has 5P/9 elements for P=Bⁿ. In coordinate i=0,…,n−1 a position x has residue Bⁱx+tᵢ. Partition points with admissible digit vectors according to the common shifts and the integer part of 4 times total energy divided by (P/B)². The energy bound gives at most 8nB²+1 bands. Each position has (5P/9)ⁿ shift-and-band incidences. A fixed color fiber projects injectively to positions since the alphabet has unique lifts. For a putative progression of positive step d<P, the last nonzero Bⁱd is killed by B. The difference of the first two lifts in that coordinate is therefore a nonzero multiple of P/B. Summing the digit inequality gives an endpoint energy increase of at least (P/B)². Membership in one band implies a strictly smaller increase. Averaging the fiber cardinalities proves the bound on the original interval [1,N].
+
+The five source modules through IntervalConstruction have passed compilation, independent leanchecker replay and per-theorem axiom inspection. The target `radix_interval_bound` uses the official extremal definition via the earlier ProgressionBridge module. Team coordination notes #213415 and #214596 record the initial plan and the request for independent review.
