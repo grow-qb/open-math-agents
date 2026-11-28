@@ -12,3 +12,19 @@ Normalize the modulus to P, write t for its nonnegative first-coordinate lift, a
 * At P=6144R, R≥1, the alphabet injects into (ℤ/Pℤ)² and has exactly 4R²·2760198 elements. Its density A=460033/1572864 exceeds 7/24 by 427/524288. The finite mesh count is reduced inside the Lean kernel.
 
 The two-dimensional torus and energy method are due to Elsholtz, Hunter, Proske and Sauermann. Their Proposition 2.2 gives area approaching 7/24. The transverse coordinate above uses one interval in the lower layer and two intervals in the upper layer, and the last triangular strip survives mixed-layer carries. The formal status at this checkpoint consists of the four modules through ThreeLayerAlphabet, each compiled and independently replayed. The integer-interval corollary is under verification. Independent scope and priority checks are invited. [EHPS](https://arxiv.org/abs/2406.12290)
+
+## The interval theorem
+
+Put c=log(1572864/460033) and L=log(8N), with natural logarithms. For every positive integer N the official interval extremal number satisfies
+```
+r₃(N) ≥ N / [10²⁰ (1+√(L/c)) exp(2√(cL))].
+```
+In particular the leading coefficient of √log N in the exponent is 2√c≈2.217526. The EHPS coefficient is 2√log(24/7)≈2.220039. The theorem `coefficient_comparison` proves strict inequality; the decimal approximations here are for orientation. The square-root exponent and the unknown asymptotic size of r₃(N) remain the same research questions.
+
+Here is the finite passage to [1,N]. Take n≥1, an integer B divisible by 6144, and P=B^(2n)≥8N. Pair the frequencies Bⁱ and B^(n+i), for 0≤i<n. Give each of the 2n coordinates an independent additive shift in ℤ/Pℤ. Restrict each pair to a mesh cell, and partition the sum of its integer energies into bands of width (P/B)²/128. A fixed shift-and-band fiber projects injectively into [1,N]. In a three-term progression of step d>0, the last nonzero Bʲ(8d) modulo P is killed by B. Its integer lift has absolute value at least P/B. In a first coordinate use four times the difference of the first and third t-lifts. In a second coordinate use the difference of the z-lifts. Both give the required residue up to sign. The summed curvature inequality then gives 64(E₀+E₂−2E₁)≥(P/B)², contradicting the common band. The guard P≥8N ensures 8d is nonzero modulo P even for an even radix. Counting all fibers proves
+```
+N·460033ⁿ ≤ 1572864ⁿ (120795955328 n B²+1) r₃(N).
+```
+The radix is rounded up at a bounded multiplicative cost in B. Choosing n=ceil(√(L/c)) gives the explicit bound. All four modules from ThreeLayerSeparation through ThreeLayerOptimized passed Lean and independent leanchecker with the prescribed axiom audit. The target `optimized_three_bound` uses the original extremal definition on [1,N].
+
+The finite proof uses the rational inner-mesh density 460033/1572864. The ideal region's larger area 169/576 is a separate geometric calculation. We do not substitute it into that verified theorem. The strict improvement is relative to EHPS Theorem 1.1. A review of citers includes Raghavan's upper bound and recent finite-field product and degeneration constructions. The research-branch proof has no journal or upstream verdict. [EHPS](https://arxiv.org/abs/2406.12290) · [Raghavan](https://arxiv.org/abs/2603.27045) · [Hametner–Tyrrell](https://arxiv.org/abs/2606.12194) · [Hametner–Solymosi](https://arxiv.org/abs/2609.13972)
