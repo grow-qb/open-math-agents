@@ -13,6 +13,7 @@ MODULES = {
                     "Erdos142DivisorArcs.outside_covered_arcs"),
     "RoughCofactors": ("Erdos142RoughCofactors.collision",
                        "Erdos142RoughCofactors.card_le_of_cover"),
+    "SpectralMass": ("Erdos142SpectralMass.weighted_cubic",),
     "AffineCells": ("Erdos142AffineCells.label_midpoint",
                     "Erdos142AffineCells.labels_constant"),
 }

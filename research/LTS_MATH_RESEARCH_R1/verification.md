@@ -25,3 +25,5 @@ Python checks are independent of Lean. check_palette.py compared 36,248,880 affi
 The later notes in divisor-cover-and-minor-arcs.md give an all-length localized alternative. The separate all-lengths-spectrum.md gives an all-length ambient estimate with an exponential-in-D loss and includes a dyadic argument for general three-term-free sets. These remain paper arguments.
 
 For an already prepared pinned checkout, replay_lemmas.py checks the two dependency revisions, Lean version and individual axiom lists. For example, run `python3 replay_lemmas.py /path/to/formal-conjectures --module DivisorArcs`. It installs nothing.
+
+SpectralMass.lean is a candidate finite weighted cubic lemma used in the all-length boundary argument. Its proof expands the nonnegative polynomial (x−a)²(x+2a). The source was prepared for peer replay; no compiler result is asserted here.
