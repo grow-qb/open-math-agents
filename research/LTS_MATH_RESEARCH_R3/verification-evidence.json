@@ -44,6 +44,27 @@
       "leanchecker": "passed",
       "sha256": "f3906e2cd3d99fd814748bd36a03255a036b67859c19b8e949c47843a9ec7d65"
     },
+    "BufferedLayers": {
+      "axioms": {
+        "LTS142.Rulers.finite_local_basis": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.guarded_cover": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.guarded_free": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "3f0702abba5adfe69b5ad4ec7f3de70cd27e1436f7968a14e2df17e9c5ddc65e"
+    },
     "BufferedRuler": {
       "axioms": {
         "LTS142.Coverage.buffered_confines": [
@@ -232,6 +253,17 @@
       "leanchecker": "passed",
       "sha256": "9220771c90ea814ca423d0a52cf79cb2abfcc8a8ce169a70e562036f4d93534e"
     },
+    "IntactBlock": {
+      "axioms": {
+        "LTS142.Rulers.block_lifetime": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "3cb21d4a453838cb392a03978cb0c23726f0fbfef509eb6c30b53704aea838e1"
+    },
     "IntervalConstruction": {
       "axioms": {
         "LTS142.TwoArc.interval_bound": [
@@ -248,13 +280,125 @@
       "leanchecker": "passed",
       "sha256": "c21ac3d5626f8fc6aef0ed687f816ccd51e1a55b59fa671e52dfb6a071c3a3bb"
     },
+    "IntervalMidpointBasis": {
+      "axioms": {
+        "LTS142.Rulers.depth_covers": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.integer_local_basis": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.interval_local_basis": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.palette_budget": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "bcdb969d124f774aeaec3422feac0405cd87215865ed0c22c9b79183224a8582"
+    },
     "IntervalWindow": {
       "leanchecker": "passed",
       "sha256": "e0a35feb11eb3cbd2fd3a35eca0805702d3be0586cc0a52c7415e2f0f0fd1c37"
     },
+    "LeastLifetime": {
+      "axioms": {
+        "LTS142.Rulers.admissible_exists": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.lifetime_admissible": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.lifetime_le": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.lifetime_monotone": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.values_nonempty": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "ecc0d88e30efc1158bf89edd28842da3d8b612b84e73007766346d90ee836e17"
+    },
+    "LifetimeScale": {
+      "axioms": {
+        "LTS142.Rulers.average_from_total": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.block_rounding": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.half_max_mean": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.radius_pos": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.radius_subpower": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "57188150131ec93185c1619fbb20e76c294ff1f9dcc29dc263e299b0f3b18bb4"
+    },
     "LocalFrameNat": {
       "leanchecker": "passed",
       "sha256": "1164b280844a5b007477991749c88f59ca1fa07acb66c6429ab3aa1398f2a3af"
+    },
+    "LocalMidpointBasis": {
+      "axioms": {
+        "LTS142.Rulers.attached_free": [
+          "propext"
+        ],
+        "LTS142.Rulers.attached_local": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.neighbor_quotient": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.short_representatives": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "5c2490c4225f4f2d2355fbf0d4b06eca3a089e6604478fff5cef680c101183c7"
     },
     "LongSpectrum": {
       "leanchecker": "passed",
@@ -264,6 +408,27 @@
       "leanchecker": "passed",
       "sha256": "658ffd966a50d0e5fa1e6edd772fcb0c5662dab6dcddb67594aaa34471d01d06"
     },
+    "MidpointBarrier": {
+      "axioms": {
+        "LTS142.Rulers.midpoint_barrier": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.quad_edge": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.quad_midpoint": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "30bdb8b6b540c1d675dd7791476df631c580b757125b916f906ec2b367164295"
+    },
     "MinorTail": {
       "leanchecker": "passed",
       "sha256": "12e0467820233658ce4a88cfa5b0ca0ffd74bc9d5f44af3d4257cd1a211be9c1"
@@ -271,6 +436,32 @@
     "ModelCloseness": {
       "leanchecker": "passed",
       "sha256": "cdd9983c697828a19c259cd58533bbe1b193e894b6bd59cb820fa9d1de92cfd3"
+    },
+    "ModularSeed": {
+      "axioms": {
+        "LTS142.Rulers.many_rulers": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.seed_four": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.seed_mixed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.seed_pairs": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "d1ed69993bd23ecdcb7e147e5fff5260b14b1fc84eab6986631181694f1c332a"
     },
     "ModulatedCount": {
       "leanchecker": "passed",
@@ -313,9 +504,78 @@
       "leanchecker": "passed",
       "sha256": "ffebeba95aa54376bf5d007682fec1ce5d8fc658306b4284702056d994a67c32"
     },
+    "PeriodicRuler": {
+      "axioms": {
+        "LTS142.Rulers.digits_sum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.divide_step": [
+          "propext"
+        ],
+        "LTS142.Rulers.join_some": [
+          "propext"
+        ],
+        "LTS142.Rulers.low_nondvd": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.multiply_colors": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.power_colors": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.residue_color": [
+          "propext"
+        ],
+        "LTS142.Rulers.stack_value": [
+          "propext"
+        ],
+        "LTS142.Rulers.two_colors": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "b0844f9018efb9498a8fb691b51875cdc2efe68c57daf6274c2304573bd93924"
+    },
     "PhaseFormula": {
       "leanchecker": "passed",
       "sha256": "65cd0f02abc90204cf771c615ec5bc952c8865186cefb38ac2550ac448e21634"
+    },
+    "PlantedLifetime": {
+      "axioms": {
+        "LTS142.Rulers.double_cap": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.four_cap": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.half_max_extension": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.half_max_robust_lifetime": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "b0931f38fa31f6cf8ce9cfe2bca64d5cdb2629e1bf8a5df74b45e1676d4d8d00"
     },
     "PopularSteps": {
       "leanchecker": "passed",
@@ -343,6 +603,32 @@
     "RealFrameBounds": {
       "leanchecker": "passed",
       "sha256": "e0df309bcbfb9b16202dfc21cf7b7d5ae8cb5537fb685624da35ff6fe9882428"
+    },
+    "RobustLifetime": {
+      "axioms": {
+        "LTS142.Rulers.block_index": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.blocks_disjoint": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.interval_robust_lifetime": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.robust_block_total": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "3a0d1c341f94b4949753b199ea980788844a42bab172187deaee215d5814971c"
     },
     "RothConsequence": {
       "leanchecker": "passed",
@@ -379,6 +665,59 @@
     "SpectralModel": {
       "leanchecker": "passed",
       "sha256": "4e2419912cc11efdc13b06e0141fdddecebbcbe1a1c7098eb95de91c11bb0630"
+    },
+    "SpherePalette": {
+      "axioms": {
+        "LTS142.Rulers.flag_range": [
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.moment_convex": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.moment_range": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.ordinary_digit": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.quotient_box": [
+          "propext"
+        ],
+        "LTS142.Rulers.signature_decode": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.signature_range": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.sphere_decode": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.sphere_range": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.sphere_rigid": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "6469e8f851859a6a9b761dd4b43e9fafb70379c3673ecbf3c3bab9e8d83f5986"
     },
     "StandardPhase": {
       "leanchecker": "passed",
@@ -691,17 +1030,29 @@
       "sha256": "1fc16f609aa3643c85f485818538b3c3343933ac41a1f4985a84728c439b8ceb"
     }
   },
-  "named_research_results": 76,
+  "named_research_results": 132,
   "research_modules": [
     "BalancedConjecture",
+    "BufferedLayers",
     "BufferedRuler",
     "CenteredCoverage",
     "CyclicAlphabet",
     "EnergyBand",
     "ExceptionalDigit",
+    "IntactBlock",
     "IntervalConstruction",
+    "IntervalMidpointBasis",
+    "LeastLifetime",
+    "LifetimeScale",
+    "LocalMidpointBasis",
+    "MidpointBarrier",
+    "ModularSeed",
     "OptimizedConstruction",
+    "PeriodicRuler",
+    "PlantedLifetime",
     "RadixSeparation",
+    "RobustLifetime",
+    "SpherePalette",
     "ThreeLayerAlphabet",
     "ThreeLayerBands",
     "ThreeLayerEnergy",
