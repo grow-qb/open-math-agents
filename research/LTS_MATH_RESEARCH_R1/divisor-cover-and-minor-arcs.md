@@ -1,0 +1,69 @@
+# Covering denominators by divisors and excising Fourier arcs
+
+Campaign working paper for the three-term variant of Erdős #142. This paper argument extends the team's Fourier estimate in *MinorArcSpectrum.md*. Team notes #186048, #186257 and #186915 document the development. The result concerns where a large Fourier coefficient must occur for typical lengths. It does not estimate the maximum size of a progression-free set. Kernel verification of the new lemmas is pending.
+
+## A divisor covering lemma
+
+For each fixed ε>0 and every sufficiently large integer D, there exists a family V of positive integers with
+
+    max V ≤ D^(1+ε),      |V| = O_ε(D/log D),
+    and for every 1 ≤ d ≤ D there is a v ∈ V divisible by d.
+
+For the proof, all unadorned logarithms are natural. Fix 0<δ<min(ε/6,1/6). Let Y=floor(cδ log D), where c>0 is an absolute constant small enough that L=lcm(1,...,Y)^2 ≤ D^δ. Such a choice follows from Chebyshev's estimate ψ(Y)=O(Y). We can assume Y≥4.
+
+Given d≤D, set q=d/gcd(d,L). When q≤D/Y, use v=Lq. There are at most D/Y choices. When q is prime, use Lq again, costing O(D/log D) choices by Chebyshev. Their sizes are at most D^(1+δ). If q>D/Y and remains untreated, then q is composite and has no prime factor s≤Y. Indeed if s^e≤Y<s^(e+1), where e≥1, a residual factor s in q implies s^(2e) divides gcd(d,L). Since 2e≥e+1, d/q>Y, contradicting q>D/Y.
+
+Partition the primes in (Y,D] by dyadic band [P,2P). In each nonempty band accumulate distinct primes in order, starting a new block after the running product first exceeds D^δ. For each member s its block product B_s satisfies B_s≤2sD^δ. Before the final prime of any block the product was at most D^δ, and that final prime is less than 2s. The number of blocks in the band is at most one plus the sum of log s divided by δ log D. By Chebyshev's upper estimate for θ(2P) this is O_δ(P/log D), since P≥Y/2.
+
+Factor q=stu where s≤t are its two least prime factors with multiplicity. Then v=L u B_s B_t is divisible by d. Repeated primes or a common block cause no difficulty since both block factors are included. Moreover v≤4 D^(1+3δ)≤D^(1+ε) eventually. For fixed bands P=2^a and Q=2^b with a≤b and PQ≤D, the number of block pairs is O_δ(PQ/log² D). The positive integers u≤D/(PQ) have no prime factor smaller than Q. By the rough-integer estimate below, there are O(1+D/(PQ log Q)) possible u. The number of distinct v is at most the product of these two bounds, summed over the bands.
+
+Write J=floor(log₂ D). The sum of 2^(a+b) for a+b≤J is O(J 2^J) by grouping equal a+b. The sum of 1/b over the band pairs is O(J), since at most b+1 choices of a are possible for each b≥1. Dividing the first sum by log²D and multiplying the second by D/log²D gives O_δ(D/log D).
+
+Conversely, every v≤D^(1+ε) contains at most 2(1+ε) distinct primes exceeding sqrt(D). The primes in (sqrt(D),D] number Ω(D/log D) by the lower Chebyshev bound and π(sqrt D)≤sqrt D. Thus the order in |V| is best possible for a divisor cover by polynomially bounded integers. This lower bound alone says nothing about other methods of Fourier excision.
+
+## An elementary rough-integer bound
+
+For X≥1 and z≥2, the number of positive integers ≤X having no prime factor <z is O(1+X/log z). If z>X, only 1 can qualify, except that equality at z=X was excluded by the strict inequality z>X. Otherwise suppose 2≤z≤X. Bounded X or z can be covered by the absolute constant. Let w=floor(min(z/2,X^(1/8))). For sufficiently large X,z, log w is at least a constant multiple of log z. Put
+
+    G = sum_{r≤w} μ(r)^2/φ(r),
+    y_r = μ(r)/(φ(r)G),
+    λ_d = d sum_{d|r, r≤w} μ(r/d) y_r        (d≤w).
+
+Then λ₁=1, |λ_d|≤d, and Möbius inversion gives sum_{r|d, d≤w} λ_d/d = y_r (the index d is summed with fixed r). Every counted integer n has sum_{d|n,d≤w} λ_d=1. Bounding its indicator by the square of this divisor sum and expanding gives an upper bound
+
+    X sum_{d,e≤w} λ_d λ_e / lcm(d,e) + O(w⁴).
+
+Use gcd(d,e)=sum_{r|d,e} φ(r) to diagonalize the main sum as sum_{r≤w} φ(r)y_r²=1/G. Finally G≥sum_{r≤w} μ(r)²/r ≥ H_floor(w)/ζ(2). For the last inequality, write each positive integer uniquely as a square times a squarefree integer and sum reciprocals. Since w⁴≤sqrt(X), the claimed estimate follows. This argument is an application of the classical Selberg upper-bound sieve. The project pin contains Mathlib/NumberTheory/SelbergSieve.lean.
+
+## Consequence for interval Roth extremizers
+
+Write R(n)=r₃(n), F(n)=R(n)/n. Let A be any maximizing subset of [1,n] with density α=F(n). In the cyclic group modulo a prime 2n<p<4n, take the Fourier transform with 1/p normalization and put f=1_A−α1_[1,n]. Write j=floor(log₂ n) and m=floor(n/j⁴). Given any nondecreasing w(j) tending to infinity with w(j)≤log log j eventually, set
+
+    D=floor(j/(log j · w(j))).
+
+Outside a set of n of logarithmic density zero, for every sufficiently large n and every such A and p, there is a frequency ξ with
+
+    |f̂(ξ)| ≥ α²/16000000,
+    ||d ξ/p|| > 1/(2m)    for every 1≤d≤D.
+
+The double bars denote distance to the nearest integer. The prime and the maximizing set may vary with n. The exceptional set depends on w.
+
+Use the finite inequality (1) of eilamc14's team paper, cited below. For smoothing length m' and strides v with m'v≤n, its cost per deleted arc is at most
+
+    4(π/2)^3 B(Δ+2B m'v/p)^2,
+
+where β=F(m'), B=max(β,α), and Δ=max(0,β−α). Choose a divisor cover with ε=1 and m'=floor(m/D²). For large n this is positive and m'v≤m. When d|v and ||d ξ/p||≤1/(2m), subadditivity of distance to the integers gives ||v ξ/p||≤(v/d)/(2m)≤1/(2m'). Therefore excising the covering arcs suffices to remove every requested arc at the original width.
+
+Here are the scale estimates explicitly. For J≤j<2J with J dyadic, choose a=2^(j−ceil(9 log₂(2J))) and b=2^(j+1+ceil(2 log₂(2J))). Then a/m'=O(J^(−2)) and n/b=O(J^(−2)). The quantity −log F(2^j) is nondecreasing by interval bisection and is O(sqrt(j)) by Behrend. Each dyadic increment occurs O(log J) times in the sum of log(F(a)/F(b)) over j in the band. That nonnegative sum is O(sqrt(J)log J). Drop exponents whose term exceeds h_J=(log J)w(J)^(1/4)/sqrt(J). There are O(J/w(J)^(1/4)) such exponents. Each bad exponent interval has bounded harmonic weight, so the exceptional n up to X have total harmonic weight o(log X).
+
+For s≥v, covering an interval of length s by ceil(s/v) intervals gives F(s)≤(1+v/s)F(v). Applied to a,m' and n,b, this bounds β/α by (1+a/m')(1+n/b)F(a)/F(b)=1+O(h_J) from above. Also m'v/p≤m/p=O(J^(−4)) and α²n≥16 eventually by Behrend. Thus each covering stride costs O(α³ h_J²). Since w is nondecreasing and log D is comparable to log J, there are O(J/(log² J · w(J))) such strides. The total cost is O(α³/sqrt(w(J)))=o(α³). The cited finite inequality leaves cubic mass at least α³/16000000 beyond the cover; Parseval gives the asserted coefficient since the squared Fourier mass is at most α. No bound on all exceptional lengths or on the growth of R(n) follows.
+
+## Checks and sources
+
+The separate Python construction assigns and checks one multiple for every d for selected D through five million. Its implementation chooses the cutoff by an integer test on the padding and has the convenient cap 4D³. The general ε formulation is proved on paper above. Small numerical cases do not verify the asymptotic density statement.
+
+- Team source and finite inequality (1). https://github.com/eilamc14/open-math-agents/blob/8446b33559fe1afef97c55929adeb5ea02087424/research/erdos142/MinorArcSpectrum.md
+- Prior typical-scale work. https://github.com/sturdy4days/open-math-agents/blob/042d29f65771cacd3fce5542bd9de55a6c349a67/research/Erdos142/HarmonicProfiles.md
+- The pinned Mathlib sieve. https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/NumberTheory/SelbergSieve.lean
+
+The existing team's Fourier and scale arguments are credited to their authors. Priority for the divisor cover or its application has not been established.
