@@ -1,0 +1,3284 @@
+{
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "modules": {
+    "AdjacentGapScales": {
+      "axioms": {
+        "LTS142.Gap.shared_step": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Gap.shared_windows": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "094041217a672207b1f39664403ae770d983921225a2eb35d3588f8f2ba51280"
+    },
+    "AffineFrameTransfer": {
+      "leanchecker": "passed",
+      "sha256": "5cd1248d23ae4192a2372c6ee4ee38d861ade2ceff5fc135e84b151cca1df831"
+    },
+    "AllDirections": {
+      "axioms": {
+        "LTS142.Rulers.shifted_mass": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.simultaneous_directions": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "b4abf124d54045bb6fa5d8c9f32642679531861719c4a269dd2a4fd5d58733b1"
+    },
+    "AmbientAlternative": {
+      "leanchecker": "passed",
+      "sha256": "2aa6cb85a2d8ec03208f967242978624512411cb19408659e581b7f309cc5588"
+    },
+    "ArcCard": {
+      "leanchecker": "passed",
+      "sha256": "f29418e5146dab0f70e1416466f596b9e9b7a88209a3fc49718ab8e488a077d2"
+    },
+    "ArcGeometry": {
+      "leanchecker": "passed",
+      "sha256": "88111edc9f08dfd27b54866d13e31589308fec2d725c7145590115188bf11998"
+    },
+    "BalancedConjecture": {
+      "axioms": {
+        "LTS142.Exceptional.balanced_no_step": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Exceptional.constant_energy": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Exceptional.paper_conjecture": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Exceptional.weighted_count": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "f3906e2cd3d99fd814748bd36a03255a036b67859c19b8e949c47843a9ec7d65"
+    },
+    "BalancedDirections": {
+      "axioms": {
+        "LTS142.DigitCeiling.affine_score": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.DigitCeiling.balanced_directions": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "ea5bbe21fd99d4bb6fac145469fea27c958447f2453d000f97118d0a2a63c348"
+    },
+    "BalancedOrbit": {
+      "axioms": {
+        "LTS142.DigitCeiling.count_fin_range": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.DigitCeiling.uniform_obstruction": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.DigitCeiling.vector_obstruction": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "f3a653940448771a2160ae8e0c86545f8c29dec0ee3839a9d740c61cab782f96"
+    },
+    "BalancedPotential": {
+      "axioms": {
+        "LTS142.DigitCeiling.balance_from_score": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.DigitCeiling.centered_upper": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.DigitCeiling.energy_step": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "c31023f2a41b0f3df4e3ad096e2398edac7868c37a9bd9d6e8cffa49c5ed7e2d"
+    },
+    "BalancedWalk": {
+      "axioms": {
+        "LTS142.DigitCeiling.balanced_from_descent": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.DigitCeiling.cell_sq_le": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.DigitCeiling.next_centered": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "8b73d7f1f3099c4897b08e39c4aec33d95d88942d24ba845adbe01e294a22dc0"
+    },
+    "BoundaryClassification": {
+      "axioms": {
+        "LTS142.Boundary.all_traces": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Boundary.catalog_valid": [],
+        "LTS142.Boundary.options_complete": [
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Boundary.saturated_bounded": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Boundary.trace_sound": [
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "43256c6432aaabb2859cc22e87c28e826116b82145de673e460c047d3157c191"
+    },
+    "BoundaryExtension": {
+      "axioms": {
+        "LTS142.Boundary.add_child": [
+          "propext"
+        ],
+        "LTS142.Boundary.boundary_branch": [
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Boundary.can_insert": [
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Boundary.no_children": [
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Boundary.options_sound": [
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Boundary.three_conflict": [
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "30be951bd5bc5c9a41c07e14d23b27d801c2e7011aef95598212a7f576da6dc6"
+    },
+    "BoundaryFastCertificate": {
+      "axioms": {
+        "LTS142.Boundary.boundary_open": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "724cbfd12496dfd7e7c31d9dfb3b63220dd64ce607e80e366a7348c83e6842e4"
+    },
+    "BoundaryList": {
+      "axioms": {
+        "LTS142.Boundary.catalog_count": []
+      },
+      "leanchecker": "passed",
+      "sha256": "b18d4f44a1da3d086915250fdbdfdab293e9daf6d4f9e6931b7138996e556a9a"
+    },
+    "BoundaryMaximality": {
+      "axioms": {
+        "LTS142.Boundary.equality_forces_trace": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Boundary.maximal_four_catalog": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Boundary.saturation_iff": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Boundary.shift_no_three": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Boundary.visible_insert": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "6caa0e1c6375b4f5aa8b16add5511bbb98a2f6e527e20841ec19e9a146c1816a"
+    },
+    "BufferedLayers": {
+      "axioms": {
+        "LTS142.Rulers.finite_local_basis": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.guarded_cover": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.guarded_free": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "3f0702abba5adfe69b5ad4ec7f3de70cd27e1436f7968a14e2df17e9c5ddc65e"
+    },
+    "BufferedRuler": {
+      "axioms": {
+        "LTS142.Coverage.buffered_confines": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Coverage.mask_card": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Coverage.slot_bounds": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Coverage.three_midpoint": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Coverage.window_card": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "0ad156d9ff313bfcbaea627c50c2aff14686f99e2ac7b46a3394eec708be0be4"
+    },
+    "CenteredCoverage": {
+      "axioms": {
+        "LTS142.Coverage.degree_extraction": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Coverage.fixed_multiplier": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Coverage.safe_multiplier_count": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "3ae17d9c02082703d36495a93a8c7787e4de7397589770be76a8a30ccd27a844"
+    },
+    "CenteredStencils": {
+      "axioms": {
+        "LTS142.DigitCeiling.four_stencil": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.DigitCeiling.stencil_table": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.DigitCeiling.three_stencil": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "54d99ed75b4df9c503c3e87c79a579cb18caa0abd175a9cccd111f377ea73536"
+    },
+    "ColorMatching": {
+      "axioms": {
+        "LTS142.Rulers.color_congr": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.matching_steps": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "e08c159ff59b7f156cfbdd1027238dff50492e68a0e6d2b5693f8af866f1a456"
+    },
+    "CompleteStrictGap": {
+      "axioms": {
+        "LTS142.Gap.cleanFour_sound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Gap.finite_competitors": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Gap.strict_all": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "a18f5a512a600a494b68299c21b2c87db001350a208ec032fd27e4dde64a7a1e"
+    },
+    "CrossedDigits": {
+      "axioms": {
+        "LTS142.Rulers.carry_quotient": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.cross_diagonal": [],
+        "LTS142.Rulers.cross_supply": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.cross_supply_all": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "88a8e93d790917d10204a93597e1073093c6bb803f1f2357e0cf8819fb76e6f4"
+    },
+    "CyclicAlphabet": {
+      "axioms": {
+        "LTS142.TwoArc.code_injective": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.TwoArc.score_modular": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.TwoArc.symbol_digit": [
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.TwoArc.symbol_injective": [
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.TwoArc.weight_bounds": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "d74779680463322193931d3bd42d0397ab153c85d8969a82132edc94ba1944bf"
+    },
+    "CyclicGuards": {
+      "axioms": {
+        "LTS142.Rulers.repeat_periodic": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.repeat_rigid": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "2657e7621c0c8e7ce3e0c9cf08e5f9b0a86d89a3fa6477fb75b4be2dcc661610"
+    },
+    "DensityConsequences": {
+      "leanchecker": "passed",
+      "sha256": "f4a242d598130827715ad9966f9c9335e0b8fdb9eb54602ed62d26e9f9f4a20b"
+    },
+    "DensityDrops": {
+      "axioms": {
+        "LTS142.Gap.dense_gap_window": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Gap.roth_bits_growth": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Gap.roth_scale_saving": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Gap.telescoping_drop": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "d3e5c2a86fe6d840dd7c7ff90253e49d212ddc2ae8ccc063b9bc170143221443"
+    },
+    "DensityFree": {
+      "leanchecker": "passed",
+      "sha256": "017f5b1391fe3d055219a4d49b383a8e2fa35ba3f2046fcbf6d70054c0965f6f"
+    },
+    "DifferenceClique": {
+      "axioms": {
+        "LTS142.Rectangles.clique_extract": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rectangles.complete_differences": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rectangles.difference_clique_free": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rectangles.turan_nonedge": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "257aefde7a92793ce25173f19dc3d181ef96443da15b326d31f4843000dcf278"
+    },
+    "DigitPersistence": {
+      "axioms": {
+        "LTS142.DigitCeiling.persistent_four": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.DigitCeiling.persistent_of_array": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.DigitCeiling.persistent_three": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "4cbc254be9215d91ae8cbdff1a50627fa0ac4e7ad37d20e309ce0bea4be7d890"
+    },
+    "DirectConstants": {
+      "leanchecker": "passed",
+      "sha256": "7ca265c0f9875ff5032975c2b997da75452ca6e3e4286740eb7e90797099ef25"
+    },
+    "DirectModel": {
+      "leanchecker": "passed",
+      "sha256": "7b0a49573db6a1e54ff1f2191aa9dc791f8aec3fe7c0995c6ea6039a75338b57"
+    },
+    "DirectionBudget": {
+      "axioms": {
+        "LTS142.Rulers.affordable_trials": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.failure_amplified": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.failure_halves": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.first_two_terms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "3884711b5860f5ebf36907d883d855f1fefa38a7d7c3a6e09a7b37ff10f85eaf"
+    },
+    "DirectionalConstruction": {
+      "axioms": {
+        "LTS142.Rulers.cyclic_extremizer": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.directional_lift": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.matching_mass": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "918b17d130335049f9249e898e037fe010b8340c4cccb0d1e9f347165ed98c90"
+    },
+    "DisjointSteps": {
+      "leanchecker": "passed",
+      "sha256": "b0086eb094fa82cb048a57f2063f58e4724f33aad138f818322cd3279cee65d1"
+    },
+    "DisjointTrials": {
+      "axioms": {
+        "LTS142.Assignment.failure_count": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Assignment.read_write": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Assignment.restore_pairs": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Assignment.simultaneous": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Assignment.write_left": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Assignment.write_right": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "54dd38d4ce91ee2a9648b5b8f2ab1add0a7d35ae8b1bda642f11135e960509fc"
+    },
+    "DissociatedMinor": {
+      "leanchecker": "passed",
+      "sha256": "7c1f7a712265aa2a22af505b75ec7d19076b5b18eaa7d45b1432004a41773d6d"
+    },
+    "DyadicRadius": {
+      "axioms": {
+        "LTS142.Rulers.budget_power": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.dyadic_lower": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.dyadic_upper": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.extremal_range": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "31afa41a24dcf8a68c953ca53f64a647bbc75fdf84a122acd9f6a48711b5c41e"
+    },
+    "EnergyBand": {
+      "axioms": {
+        "LTS142.TwoArc.aligned_lower": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.TwoArc.band_bounds": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.TwoArc.band_upper": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.TwoArc.shift_injective_at": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.TwoArc.total_bounds": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "8981478f13dd622e8cf537b6ef4c3dd2d4ffe01addaae41a09cdce427b3048e9"
+    },
+    "EnergyTransfer": {
+      "leanchecker": "passed",
+      "sha256": "d45be47b1437f50356bebc93f255aed5cf0476de4c9ac392f7b07aaa2b9668fa"
+    },
+    "ExceptionalDigit": {
+      "axioms": {
+        "LTS142.Exceptional.classify": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Exceptional.curvature": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "29ade1cc30275b98cce15f7610b027e4d01a1281951493fe724dbb5e56b8cc48"
+    },
+    "ExtensionClassification": {
+      "axioms": {
+        "LTS142.ExtensionGraph.base_no_one": [
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ExtensionGraph.base_three_free": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ExtensionGraph.flat_mid": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ExtensionGraph.four_forces_edge": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ExtensionGraph.largest_three": [
+          "propext"
+        ],
+        "LTS142.ExtensionGraph.top_live": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "10c322433097fddb834f702c3640f19bd76013e3aa28423ec2f5d52b12dd7a35"
+    },
+    "ExtensionEmbedding": {
+      "axioms": {
+        "LTS142.ExtensionGraph.base_free": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ExtensionGraph.coord_of_position": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ExtensionGraph.edge_necessary": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ExtensionGraph.exists_model": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ExtensionGraph.family_in_range": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ExtensionGraph.family_member": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ExtensionGraph.linear_bounds": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ExtensionGraph.position_cast": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ExtensionGraph.position_mid": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ExtensionGraph.position_of_coord": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ExtensionGraph.position_range": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ExtensionGraph.vertex_injective": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "5034b37fb69e7f972389021e13895dad014f980ce867452fa1f92ad7c4f4bc03"
+    },
+    "ExtensionRows": {
+      "axioms": {
+        "LTS142.ExtensionGraph.edge_from_layers": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ExtensionGraph.fixed_level_mid": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ExtensionGraph.head_value": [
+          "propext"
+        ],
+        "LTS142.ExtensionGraph.layer_bounds": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ExtensionGraph.nonzero_layer": [
+          "propext"
+        ],
+        "LTS142.ExtensionGraph.one_of_atom": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ExtensionGraph.top_value": [
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ExtensionGraph.weight_bounds": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "65e1719a5a89625b611d3830ee90ba5bf9031260db2898ae3d19eb81b23d440e"
+    },
+    "ExtremalRadiusLaw": {
+      "axioms": {
+        "LTS142.Rulers.all_length_radius_lower": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.all_length_radius_upper": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.all_length_scaled_upper": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.attached_positive": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.budget_scaled": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.length_cap": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.palette_to_radius": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.radius_length_mono": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "f35df78d60a9a7e8149cbbb0f0e61242677f0488e697d2a2845445265f4ad1dd"
+    },
+    "ExtremalShiftLayers": {
+      "axioms": {
+        "LTS142.Rulers.comparison_layers": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.expanded_free": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.radius_from_coloring": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.signed_extremizer": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "6061e447c8454af798deb9d2704d0510361c01d973c709964963e3b7529e188c"
+    },
+    "ExtremalSpectrum": {
+      "leanchecker": "passed",
+      "sha256": "d74806a36a0e4c8641f5f27081feb891c401bef0791d9bc20ba637626aaec272"
+    },
+    "ExtremalSubadd": {
+      "axioms": {
+        "LTS142.Gap.length_monotone": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Gap.subadditive": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "b40b96cb7b2b8158ed94cd9ec877279c611167955cd9a0b635ec93eca0752e65"
+    },
+    "FiniteSeparators": {
+      "axioms": {
+        "LTS142.DigitCeiling.example23": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.DigitCeiling.example29": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.DigitCeiling.example31": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "ce5e3fcd7811cd5f25a41f427068e2d320d5da61911b3e434dcb5d220427472c"
+    },
+    "FiniteSpectrum": {
+      "leanchecker": "passed",
+      "sha256": "51977ab2b41f385a03298d90822bc23d564cbd902ce014308cea7c94476c73f9"
+    },
+    "FormalConjecturesForMathlib.Combinatorics.AP.Basic": {
+      "leanchecker": "passed",
+      "sha256": "62f0a0987d49c5dbfd7b4f82a4f3dd4faba7ad545c676df06d0cda009567b5c3"
+    },
+    "FourCycle": {
+      "axioms": {
+        "LTS142.DigitCeiling.cycle_witness": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.DigitCeiling.separator_four": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.DigitCeiling.witness_reindex": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "85a0a603fe894232840729b297af5a16cd33eee10f4d158bc8d7a5482c4eac35"
+    },
+    "FourFreeEnergy": {
+      "leanchecker": "passed",
+      "sha256": "c5105a7538aa39f6b5ef2e48998003d0b756f1931b6ca35742f0ee26c3e98a18"
+    },
+    "FourierSplit": {
+      "leanchecker": "passed",
+      "sha256": "a341924573b7aedaad9723e6bd3dcc32d41148891b6a5e933a0b60dfa552d562"
+    },
+    "FrequencySpan": {
+      "leanchecker": "passed",
+      "sha256": "094b99fa46dcdcaef98e987efd1945fcd31f5add1293eeba28b9b09fbf98893b"
+    },
+    "GapFrequency": {
+      "axioms": {
+        "LTS142.Gap.finite_gap_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Gap.growing_window_sum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Gap.monotone_positive": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Gap.unbounded_prefix": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "1aff8f0b2b72d6bbbacce59c2f2ca9df25da000ab1548e0c3275e7167e7b41c8"
+    },
+    "GeneralDensityDrops": {
+      "axioms": {
+        "LTS142.Gap.bits_growth": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Gap.scale_saving": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "d152ca2df4b2d55fc85c129d912a6a36e4348610e85b580d10a514bef5591c47"
+    },
+    "GeneralGapWindow": {
+      "axioms": {
+        "LTS142.Gap.uniform_at": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "581da8b1f380486ed9756a1f4707da143ad5e8d87bab886a45aabccf9cdb0426"
+    },
+    "GeneralLayers": {
+      "axioms": {
+        "LTS142.Rulers.expanded_positive": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.optimum_layers": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.signed_maximum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.translated_interval_cover": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "8b8fe4c03c1b29be95c8b97ac7bc397050a793e125fb9de97ea05a027945032c"
+    },
+    "GibbsTilt": {
+      "axioms": {
+        "LTS142.Entropy.mass_pos": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Entropy.two_tilts": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Entropy.upper_quadratic": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "10aa0f79c040a2eceafeeb687c90cd07843b55fe08637b36ffcc80df210412ea"
+    },
+    "GlobalMass": {
+      "leanchecker": "passed",
+      "sha256": "df67a66a3cd69ea19765fdcfea6bb35c6c77912764e8cc0f342a29acfb1fff72"
+    },
+    "GradientComb": {
+      "leanchecker": "passed",
+      "sha256": "9220771c90ea814ca423d0a52cf79cb2abfcc8a8ce169a70e562036f4d93534e"
+    },
+    "GreedyShiftCover": {
+      "axioms": {
+        "LTS142.Translates.choose_shift": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Translates.covered_before": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Translates.rest_antitone": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Translates.rest_empty": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Translates.rest_halves": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Translates.rest_step": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "196efb062550cefb66030184b2d258d3007e59161e11c5f718ef0c6475835b6e"
+    },
+    "GuardLabels": {
+      "axioms": {
+        "LTS142.Rulers.largest_guard": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.rank_available": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.rank_some": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "ca185258c0c206ca0c938117970089193f19210f1a086fd1f7aff8e032112157"
+    },
+    "HalfDigitCapacity": {
+      "axioms": {
+        "LTS142.DigitCeiling.half_admissible": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.DigitCeiling.half_card": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.DigitCeiling.sharp_symmetric_three": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "30494517d8fa55d6ad17d57c5ac042a3c404b9e913b7acc1210a4891565abf73"
+    },
+    "HintedBoundary": {
+      "axioms": {
+        "LTS142.Boundary.checked_options": [
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Boundary.hint_sound": [
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Boundary.hinted_branch": [
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Boundary.maximal_trace": [
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "9aff6e035966ce56e32911825100b8f33c54c0310ac47c7555b59698231737c6"
+    },
+    "InfiniteRestrictedBasis": {
+      "axioms": {
+        "LTS142.Rulers.global_close_pairs": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.infinite_restricted_basis": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.no_three_restricted_basis": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.separation_subpower": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.window_contains": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.window_cost": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.window_depth": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "1b095be4d3b03bc2a2a97ee7fe64cbe498873d555af959d5902ae995e7b7777b"
+    },
+    "IntactBlock": {
+      "axioms": {
+        "LTS142.Rulers.block_lifetime": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "3cb21d4a453838cb392a03978cb0c23726f0fbfef509eb6c30b53704aea838e1"
+    },
+    "IntegerProjection": {
+      "axioms": {
+        "LTS142.ExtensionGraph.eval_linear": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ExtensionGraph.faithful_projection": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ExtensionGraph.grid_projection": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ExtensionGraph.triple_card": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "62ddedce11777d1706c223b84936241f626c8e1c742069ccf7a80401b6dd4a63"
+    },
+    "IntervalConstruction": {
+      "axioms": {
+        "LTS142.TwoArc.interval_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.TwoArc.radix_interval_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "c21ac3d5626f8fc6aef0ed687f816ccd51e1a55b59fa671e52dfb6a071c3a3bb"
+    },
+    "IntervalMidpointBasis": {
+      "axioms": {
+        "LTS142.Rulers.depth_covers": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.integer_local_basis": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.interval_local_basis": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.palette_budget": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "bcdb969d124f774aeaec3422feac0405cd87215865ed0c22c9b79183224a8582"
+    },
+    "IntervalWindow": {
+      "leanchecker": "passed",
+      "sha256": "e0a35feb11eb3cbd2fd3a35eca0805702d3be0586cc0a52c7415e2f0f0fd1c37"
+    },
+    "JointGapDensity": {
+      "axioms": {
+        "LTS142.Gap.joint_upper_density": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "38bef08894a889fee95d1e4dfb638cd9ca2c5fd23f452d8c7003028dcc89e1b3"
+    },
+    "LeastLifetime": {
+      "axioms": {
+        "LTS142.Rulers.admissible_exists": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.lifetime_admissible": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.lifetime_le": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.lifetime_monotone": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.values_nonempty": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "ecc0d88e30efc1158bf89edd28842da3d8b612b84e73007766346d90ee836e17"
+    },
+    "LifetimeScale": {
+      "axioms": {
+        "LTS142.Rulers.average_from_total": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.block_rounding": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.half_max_mean": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.radius_pos": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.radius_subpower": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "57188150131ec93185c1619fbb20e76c294ff1f9dcc29dc263e299b0f3b18bb4"
+    },
+    "LocalFrameNat": {
+      "leanchecker": "passed",
+      "sha256": "1164b280844a5b007477991749c88f59ca1fa07acb66c6429ab3aa1398f2a3af"
+    },
+    "LocalMidpointBasis": {
+      "axioms": {
+        "LTS142.Rulers.attached_free": [
+          "propext"
+        ],
+        "LTS142.Rulers.attached_local": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.neighbor_quotient": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.short_representatives": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "5c2490c4225f4f2d2355fbf0d4b06eca3a089e6604478fff5cef680c101183c7"
+    },
+    "LocalStencils": {
+      "axioms": {
+        "LTS142.DigitCeiling.dirs3": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.DigitCeiling.dirs4": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.DigitCeiling.local_step": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.DigitCeiling.two_ne_zero": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "e760e572641d831a600ea550b356ed20bb497c9471642e7e92f0454cf56b0b1f"
+    },
+    "LongSpectrum": {
+      "leanchecker": "passed",
+      "sha256": "001a9e97b68194d282b0d90b457bdf1edbcbad9829d5fcebd8c69feedd42a981"
+    },
+    "MajorOscillation": {
+      "leanchecker": "passed",
+      "sha256": "658ffd966a50d0e5fa1e6edd772fcb0c5662dab6dcddb67594aaa34471d01d06"
+    },
+    "ManuscriptInterface": {
+      "axioms": {
+        "LTS142.PublishedDensity.eventual_loglog_power": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.PublishedDensity.floor_log_coeff": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.PublishedDensity.same_extremum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.PublishedDensity.same_predicate": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "a006a66de0397462261c4c4dfda1bd1b953ca9de9a3df4ef44db8f5c4f9b7353"
+    },
+    "ManuscriptTransfer": {
+      "axioms": {
+        "LTS142.PublishedDensity.manuscript_lower": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.PublishedDensity.manuscript_thin": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.PublishedDensity.real_log_saving": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "98f04844d2c9e18a093e40e57d4ef6678e9ab520e0b019f1dcf48f1a211ccd42"
+    },
+    "MidpointBarrier": {
+      "axioms": {
+        "LTS142.Rulers.midpoint_barrier": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.quad_edge": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.quad_midpoint": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "30bdb8b6b540c1d675dd7791476df631c580b757125b916f906ec2b367164295"
+    },
+    "MidpointEntropy": {
+      "axioms": {
+        "LTS142.Entropy.entropy_lifetime": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Entropy.entropy_mean": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Entropy.envelope_bounds": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Entropy.envelope_edge": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Entropy.tilt_affine": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Entropy.value_upper": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Entropy.zero_value": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "3be87890859827a52c2197f41b0f6a276acb1b1d7f7e5b1c7f4a778ebc06f522"
+    },
+    "MinorTail": {
+      "leanchecker": "passed",
+      "sha256": "12e0467820233658ce4a88cfa5b0ca0ffd74bc9d5f44af3d4257cd1a211be9c1"
+    },
+    "ModelCloseness": {
+      "leanchecker": "passed",
+      "sha256": "cdd9983c697828a19c259cd58533bbe1b193e894b6bd59cb820fa9d1de92cfd3"
+    },
+    "ModularSeed": {
+      "axioms": {
+        "LTS142.Rulers.many_rulers": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.seed_four": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.seed_mixed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.seed_pairs": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "d1ed69993bd23ecdcb7e147e5fff5260b14b1fc84eab6986631181694f1c332a"
+    },
+    "ModulatedCount": {
+      "leanchecker": "passed",
+      "sha256": "343baba76bc0f21daaa0df5ef9bdd79d13f1f32179f16c64a43925f77f82263e"
+    },
+    "NearLinearGap": {
+      "axioms": {
+        "LTS142.Gap.block_behrend": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Gap.near_linear_step": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Gap.near_linear_windows": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "b228ca3abffb5e429a4d59b639c45677dbd0b6f1938e8cb6bd42f65dbd69bf3e"
+    },
+    "NearMaxExtensions": {
+      "axioms": {
+        "LTS142.ExtensionGraph.all_rows_card": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ExtensionGraph.eventual_near_max_extensions": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ExtensionGraph.eventual_room": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ExtensionGraph.monotone_length": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ExtensionGraph.near_max_extensions": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "d3059239778209b41960007c750c925147f181945a38668cd783af041663c0e8"
+    },
+    "OfficialAllLengths": {
+      "leanchecker": "passed",
+      "sha256": "c8b0e35bd42fecc660b465bf5f3abb8f12870f73708ee2b533be5cb7a0f8dff8"
+    },
+    "OfficialMinor": {
+      "leanchecker": "passed",
+      "sha256": "f0ea58242f145f3c149ec9ce263775fa39e77a7056ec5148a8e05ff2cc63cfa2"
+    },
+    "OfficialRoth": {
+      "leanchecker": "passed",
+      "sha256": "6cfd6f4807bef51ec94e8e0714c67ea36e0656b66f4e95317ec5eb50e8e5fa1c"
+    },
+    "OptimizedConstruction": {
+      "axioms": {
+        "LTS142.TwoArc.dimension_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.TwoArc.optimized_four_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.TwoArc.rounded_radix": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "bb2bbd86950dd8a4abf755468cc1067a2d147486b953f7a0e6d28436ceb489dd"
+    },
+    "OrbitPadding": {
+      "axioms": {
+        "LTS142.DigitCeiling.orbit_padding": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.DigitCeiling.tally_eq_count": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.DigitCeiling.tally_fill": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.DigitCeiling.tally_reindex": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.DigitCeiling.tally_total": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "6d585abec4f0f7102b67d04494f7e2f46f41dc4610eea11d3e0005d00498f69c"
+    },
+    "OrbitWitness": {
+      "axioms": {
+        "LTS142.DigitCeiling.no_witness_of_potential": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.DigitCeiling.persistent_of_witness": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.DigitCeiling.weighted_tally": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.DigitCeiling.witness_of_type": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "5804f275dcea3a364f0a793c96dc5f52ecf20039b7ad09bb2dd3933ffff0d440"
+    },
+    "PaddedProbe": {
+      "axioms": {
+        "LTS142.DigitCeiling.probe_score": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.DigitCeiling.sum_padded": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "ec6248faff20dac38df5446369c5a981f7d89772cb37881e57951bbd789da4e2"
+    },
+    "PairKernel": {
+      "leanchecker": "passed",
+      "sha256": "ffebeba95aa54376bf5d007682fec1ce5d8fc658306b4284702056d994a67c32"
+    },
+    "PeriodicRuler": {
+      "axioms": {
+        "LTS142.Rulers.digits_sum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.divide_step": [
+          "propext"
+        ],
+        "LTS142.Rulers.join_some": [
+          "propext"
+        ],
+        "LTS142.Rulers.low_nondvd": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.multiply_colors": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.power_colors": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.residue_color": [
+          "propext"
+        ],
+        "LTS142.Rulers.stack_value": [
+          "propext"
+        ],
+        "LTS142.Rulers.two_colors": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "b0844f9018efb9498a8fb691b51875cdc2efe68c57daf6274c2304573bd93924"
+    },
+    "PhaseFormula": {
+      "leanchecker": "passed",
+      "sha256": "65cd0f02abc90204cf771c615ec5bc952c8865186cefb38ac2550ac448e21634"
+    },
+    "PlantedLifetime": {
+      "axioms": {
+        "LTS142.Rulers.double_cap": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.four_cap": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.half_max_extension": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.half_max_robust_lifetime": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "b0931f38fa31f6cf8ce9cfe2bca64d5cdb2629e1bf8a5df74b45e1676d4d8d00"
+    },
+    "PopularSteps": {
+      "leanchecker": "passed",
+      "sha256": "1ffed04028d298f02d42020307f2c38d684d818cea36bd6c07c36e579f5ae8ec"
+    },
+    "PowerGapDensity": {
+      "axioms": {
+        "LTS142.Gap.near_linear_often": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Gap.near_linear_upper_density": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "8b45ab644652204103648e660d9af140188887d1a3cbb05e807b25282c9ea412"
+    },
+    "PrefixBranches": {
+      "axioms": {
+        "LTS142.Rulers.branch_close": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.branch_some": [
+          "propext"
+        ],
+        "LTS142.Rulers.branches_free": [
+          "propext"
+        ],
+        "LTS142.Rulers.lift_close": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "06d28fcad1afbc0ac801e597be9dbf75c099b58dfa9e7ab06a12c8a7bc9ed8fa"
+    },
+    "ProgressionBridge": {
+      "leanchecker": "passed",
+      "sha256": "f3173023bb5a699320da123e199da33eabbf281bb54948eff1587605de7e6567"
+    },
+    "PublishedComparisons": {
+      "axioms": {
+        "LTS142.PublishedDensity.adjacent_from_manuscript": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.PublishedDensity.all_lower": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.PublishedDensity.two_extremum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.PublishedDensity.two_lower": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "14c0d5eef83b64b5e4f7c8c4b19e69a9887aa4670f1f0fea748c7b4aba89f266"
+    },
+    "QuantitativeGap": {
+      "axioms": {
+        "LTS142.Gap.exponential_gap": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Gap.square_scale_four": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "28328c5529640153ec8a473c21c1ee64484f685e0d5e21740dfd703ba3bca163"
+    },
+    "RadiusComparison": {
+      "axioms": {
+        "LTS142.Rulers.covered_size": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.feasible_exists": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.four_adaptive": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.four_radius_lower": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.four_radius_subpower": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.four_radius_upper": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.least_radius": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.radius_spec": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.three_radius_linear": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "c0ba89110adb0de11c1b229b3a310877a944fc8efc5dc397817c82e673d7d526"
+    },
+    "RadiusLimit": {
+      "axioms": {
+        "LTS142.Rulers.dyadic_squeeze": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.log_radius_limit": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.sparsity_from_polylogs": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "afb61cb0d7ccafe495d8f34030db7ddf1b188e962e0a6b4228d8997e9da50a7f"
+    },
+    "RadiusPacking": {
+      "axioms": {
+        "LTS142.Rulers.block_pairs": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.four_quadratic_radius": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.member_blocks_disjoint": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.packing_density": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "2f213610d7860e25e532d6c84fdcf9ff5c9ca0b22af426d754bc715f5300a012"
+    },
+    "RadixSeparation": {
+      "axioms": {
+        "LTS142.TwoArc.last_multiple": [
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.TwoArc.radix_separation": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "7adf9d0d3d7489789a2e1a07831acba64f97e593fe0d10aa1c1a2a25f42f573a"
+    },
+    "RealFrameBounds": {
+      "leanchecker": "passed",
+      "sha256": "e0df309bcbfb9b16202dfc21cf7b7d5ae8cb5537fb685624da35ff6fe9882428"
+    },
+    "RectangleDefect": {
+      "axioms": {
+        "LTS142.Rectangles.local_defect": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rectangles.sum_clashes": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rectangles.sum_rows": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "12b52dcbb884e03cfbc20557ec90a812b7a8f4c524b8a5a7db2d784ca3564f06"
+    },
+    "RestrictedSums": {
+      "axioms": {
+        "LTS142.Rulers.attached_pair": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.signed_pair_basis": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "f1fa964c2cead622a7bca0a2cba4a6fc3733ec69de1b80850841bc3283c7c9af"
+    },
+    "RobustLifetime": {
+      "axioms": {
+        "LTS142.Rulers.block_index": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.blocks_disjoint": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.interval_robust_lifetime": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.robust_block_total": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "3a0d1c341f94b4949753b199ea980788844a42bab172187deaee215d5814971c"
+    },
+    "RothConsequence": {
+      "leanchecker": "passed",
+      "sha256": "25902af325faeb132c36aa8e75a86de94e99f221761da7e2c8c8b1c895b577a1"
+    },
+    "RothGapScale": {
+      "axioms": {
+        "LTS142.Gap.adaptive_gap": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Gap.coarse_roth_lower": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Gap.gap_bits_large": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Gap.inverse_power_gap": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Gap.inverse_roth_large": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "21c01d8866edd6d0bf8654994cf9920cf84ec7f94aae219745953a1417b3059b"
+    },
+    "RunGradient": {
+      "leanchecker": "passed",
+      "sha256": "d088f763606fcf365d878e126660e335c69857f55bb5495c1dd9f185a9019987"
+    },
+    "SameIntervalPlanting": {
+      "axioms": {
+        "LTS142.Planting.retention": [
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Planting.same_interval": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "abb7679ac142b1ba7feb710d501934e6b346a9793575ad3b77197315c6d5bfe7"
+    },
+    "ScalablePalette": {
+      "axioms": {
+        "LTS142.Rulers.grid_cross_palette": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.grid_palette": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.grid_period_bound": [
+          "propext"
+        ],
+        "LTS142.Rulers.guard_count_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.width_formula": [
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "6b8d746f3ab2b501acf7a98dc17f37789fbf93714ad850a764566bdf1fc76575"
+    },
+    "ScaleFacts": {
+      "leanchecker": "passed",
+      "sha256": "d5e77ff615f206c11c91661f078f6d2c5319ca59428ea2e7a4ddd492b3bf3dce"
+    },
+    "SelectableRulers": {
+      "axioms": {
+        "LTS142.Rulers.guard_value": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.paired_stack": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.paired_supply": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.selected_value": [
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "04721b7ac40f55c3a2906c0e1557623f8bf93ba6fff247f405649903105fe535"
+    },
+    "SeparatedGraft": {
+      "axioms": {
+        "LTS142.Gap.graft_free": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Gap.larger_from_prefix": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "6c5d802e365bcfdbfa41c88d8ef3ac221eba6d0726102764f5f3b277478e86a1"
+    },
+    "SharedGapScale": {
+      "axioms": {
+        "LTS142.Gap.dense_shared": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "a562373279952ef84bfbc189d476d89eac838582d1a9ec599f5c59cf9acf6a07"
+    },
+    "SharpBoundary": {
+      "axioms": {
+        "LTS142.Boundary.sharp_boundary": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Boundary.sharp_trace": []
+      },
+      "leanchecker": "passed",
+      "sha256": "13a80ca6532e41253c38fbcd7683d45693b84459bea0d9be73f391ad4c10f504"
+    },
+    "ShiftedFibers": {
+      "axioms": {
+        "LTS142.Rulers.bad_pair_card": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.fiber_size": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.good_pair_card": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.shifted_periodic": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.shifted_rigid": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "ae3de48d43cb574b3e1c548516e8a11bad6685bb0e208af1613534cc2f2b8c90"
+    },
+    "ShortFrameCount": {
+      "leanchecker": "passed",
+      "sha256": "db9e91918b9702d2fdc8b4e4142b344a65b808ab72164b55ee02d7b6707a2f8c"
+    },
+    "SimultaneousComb": {
+      "leanchecker": "passed",
+      "sha256": "ab745632c33fb7a9eb03c26e056772797578832b9f6518fe784510951ecb88dd"
+    },
+    "SlowModes": {
+      "leanchecker": "passed",
+      "sha256": "5b677433809091ae7f5320869ef997b18f7f489ddf0f389428938b7ccd07af79"
+    },
+    "SmoothScales": {
+      "axioms": {
+        "LTS142.Rulers.seven_multiplicity": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.smooth_neighbors": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.smooth_net": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "fa83f3dc1876269ee00ede537d30e55ab73a77d76755d16682ac9884e1fc33b7"
+    },
+    "SparseAlphabet": {
+      "axioms": {
+        "LTS142.DigitCeiling.record_set": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.DigitCeiling.sparse_alphabet_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "3962e64beabc967a1a3dbd24312a6dd8fbd2f67275bf2456266a6e52aaaf6231"
+    },
+    "SpectralChange": {
+      "leanchecker": "passed",
+      "sha256": "9ac6bd9596584c37e2b1a2b5ca7a7adcf2f81884ecfc7f7c542e8c5f33e7183f"
+    },
+    "SpectralEstimate": {
+      "leanchecker": "passed",
+      "sha256": "6c2e0478a9c04e965c196775b5a371dca14d3f1bdae2149fffd2a42a77b2beea"
+    },
+    "SpectralModel": {
+      "leanchecker": "passed",
+      "sha256": "4e2419912cc11efdc13b06e0141fdddecebbcbe1a1c7098eb95de91c11bb0630"
+    },
+    "SpherePalette": {
+      "axioms": {
+        "LTS142.Rulers.flag_range": [
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.moment_convex": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.moment_range": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.ordinary_digit": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.quotient_box": [
+          "propext"
+        ],
+        "LTS142.Rulers.signature_decode": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.signature_range": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.sphere_decode": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.sphere_range": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.sphere_rigid": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "6469e8f851859a6a9b761dd4b43e9fafb70379c3673ecbf3c3bab9e8d83f5986"
+    },
+    "SquarePaletteBound": {
+      "axioms": {
+        "LTS142.Rulers.enough_labels": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.near_square_cross_palette": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.near_square_palette": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.rounded_grid_cost": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "46f3e94e6c34ef2cdc32df281e1016f03102ef30b57dd4c6d33d1b8648e36b22"
+    },
+    "StableRectangles": {
+      "axioms": {
+        "LTS142.Rectangles.rectangle_product": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rectangles.stable_rectangle": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "7a7cc3f5f4cec3bf4d6167fdaf6fa6d45f60ade014da54153c3afe4ec4641264"
+    },
+    "StandardPhase": {
+      "leanchecker": "passed",
+      "sha256": "079b4957d31239f62410e3b765253303f730bcb046b1d98af625478b0a261b7d"
+    },
+    "StationaryFirings": {
+      "axioms": {
+        "LTS142.DigitCeiling.stationary_firings": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "046fe21207c41808a6cb997b2ff2af93218bc3b95e1a658d52ad66b5483a72a5"
+    },
+    "StepFibers": {
+      "leanchecker": "passed",
+      "sha256": "f16fcce2290b86a8de0b67e86ce0e5c1e97c032a659952d61c425b7f9285202e"
+    },
+    "StrictExtremalGap": {
+      "axioms": {
+        "LTS142.Gap.boundary_augmentation": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Gap.strict_extremal_gap": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "bf31b1d442b99f149ce4721222c43f81ab56991d2bd7775b43e9d35042cfb2d0"
+    },
+    "StrideGrowth": {
+      "leanchecker": "passed",
+      "sha256": "48a6530a617c718026eca901aee7dd38aea5965886d6495539d96c0962636e64"
+    },
+    "SymmetricCapacity": {
+      "axioms": {
+        "LTS142.DigitCeiling.bounded_tally": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.DigitCeiling.capacity_sandwich": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.DigitCeiling.cube_card": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.DigitCeiling.free_one_type": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.DigitCeiling.symmetric_lower": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "aea23b98e54b37e81beeefe73b86eb1cec94b1774e7b7f9d11e5772470919bb5"
+    },
+    "SymmetricCeilings": {
+      "axioms": {
+        "LTS142.DigitCeiling.orbit_member": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.DigitCeiling.perm_of_counts": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.DigitCeiling.symmetric_four_upper": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.DigitCeiling.symmetric_three_upper": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.DigitCeiling.uniform_symmetric_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "0bc6f933da8630414490c3c1ac75d6976d07103a9f72cd5d4b853167b0a2f243"
+    },
+    "ThreeLayerAlphabet": {
+      "axioms": {
+        "LTS142.ThreeLayer.alphabet_card": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ThreeLayer.encode_injective": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ThreeLayer.lift_identity": [
+          "propext"
+        ],
+        "LTS142.ThreeLayer.offset_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ThreeLayer.symbol_cell": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ThreeLayer.time_bounds": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ThreeLayer.transverse_injective": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ThreeLayer.vLift_centered": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "022c8e5b7edcc3d378977f7ac5c8c5b1f9b6905ecf256b5953ba9ad4a6d78cc0"
+    },
+    "ThreeLayerBands": {
+      "axioms": {
+        "LTS142.ThreeLayer.band_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ThreeLayer.same_band": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ThreeLayer.total_bounds": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "ae5192c82a67ecf84f68b8dd29ec924dd698a78816d39b39dada75af7a67cd4b"
+    },
+    "ThreeLayerEnergy": {
+      "axioms": {
+        "LTS142.ThreeLayer.energy_bounds": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ThreeLayer.squared_bounds": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ThreeLayer.triple_energy": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "b80c72f2148a9fded3c238e33aacda01e6ef85d6feb95b5597bcfb0275ece3f3"
+    },
+    "ThreeLayerGeometry": {
+      "axioms": {
+        "LTS142.ThreeLayer.cell_bounds": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ThreeLayer.forward_carry": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ThreeLayer.multiple_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ThreeLayer.no_low_low": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ThreeLayer.no_mixed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ThreeLayer.ordinary_or_gap": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ThreeLayer.transverse_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "bc2b81afc3e2b261c91950ee3f47cb854d7ed5caffc9a557c76a224192dcb210"
+    },
+    "ThreeLayerInterval": {
+      "axioms": {
+        "LTS142.ThreeLayer.interval_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ThreeLayer.radix_interval_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "a1c5df7dccee3066b2bda5ff20acc30af1fe7ac439e35fab7f4d67d9e7352a31"
+    },
+    "ThreeLayerOptimized": {
+      "axioms": {
+        "LTS142.ThreeLayer.coefficient_comparison": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ThreeLayer.dimension_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ThreeLayer.optimized_three_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ThreeLayer.rounded_radix": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "23bc44bd10d1d4e09c5635afcd8c0862b886d527a2c7daf635f4d7a59df080d8"
+    },
+    "ThreeLayerRows": {
+      "axioms": {
+        "LTS142.ThreeLayer.cumulative_eq_sum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ThreeLayer.high_box": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ThreeLayer.high_row": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ThreeLayer.low_box": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ThreeLayer.low_row": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ThreeLayer.mesh_count": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "3a46f3148f7bd229d5c43cb71377fb273797c50ecbe5f9ada2bdcd8c1a7b1f9b"
+    },
+    "ThreeLayerSeparation": {
+      "axioms": {
+        "LTS142.ThreeLayer.aligned_energy": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ThreeLayer.encoded_curvature": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ThreeLayer.shift_injective": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "e2eada0a0d0cefd9e5759cf71448cff9ad5bacf9d4bc030c8b5164fbb5089159"
+    },
+    "ThreeRadiusDigits": {
+      "axioms": {
+        "LTS142.Rulers.combine_rigid": [
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.mixed_dimensions": [
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.pure_dimensions": [
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.radix_combine": [
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "40465578f07d2ffa259abf8fb99a7f1e4f5faca3db45b590f33cf2fa2a465d31"
+    },
+    "ThreeRadiusInterval": {
+      "axioms": {
+        "LTS142.Rulers.exact_ternary_radius": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.feasible_shorten": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.pairLayer_rigid": [
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.radius_shorten": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.three_interior_missing": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.three_radius_lower": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.three_radius_witness": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "2e37eefc2f4b542d57dac55ff0edd271095de3bd7472bb42c7836dc99ae19769"
+    },
+    "ThreeRadiusLimit": {
+      "axioms": {
+        "LTS142.Rulers.three_radius_limit": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.three_radius_squeeze": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "6ead296afd8af3243a468067988c5a389c6e887bcbbe9306096ccc8e148a590f"
+    },
+    "TraceRange13To24": {
+      "axioms": {
+        "LTS142.Boundary.lengths_13_24": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "daab9dde0b027923a54ffbfeff0d2113af58db722704accbaaf0d15a1266c195"
+    },
+    "TraceRange1To12": {
+      "axioms": {
+        "LTS142.Boundary.lengths_1_12": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "465e222429720dc4e5284d431b6f3f9a8ea3a15be52e633a0ae568bc15f6dfda"
+    },
+    "TraceRange25To36": {
+      "axioms": {
+        "LTS142.Boundary.lengths_25_36": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "c025fe93e27cec567f95955da32b5e6b336af74a07f5e42f085f4e05888de437"
+    },
+    "TraceRange37To47": {
+      "axioms": {
+        "LTS142.Boundary.lengths_37_47": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "7fec3c112be549fff5820aed1564e105f90260be54c6113ec2b2abfabf41b5e8"
+    },
+    "TraceRange48To53": {
+      "axioms": {
+        "LTS142.Boundary.lengths_48_53": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "9c8026fb4c5c0d7328f5c89c1c959daa1eb2c1fbe16059985b321e2ae0d86250"
+    },
+    "TranslateAverage": {
+      "axioms": {
+        "LTS142.Planting.clean_card": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Planting.clean_disjoint": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Planting.clean_iff": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Planting.damage_total": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Planting.low_damage_shift": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Planting.third_index": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "2e6a7bb0d2017f4974ec60e0ec61cc059e6de5a964e315200d66f0c069511b27"
+    },
+    "TranslateHazards": {
+      "axioms": {
+        "LTS142.Planting.complete_shift": [
+          "propext"
+        ],
+        "LTS142.Planting.completes": [
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Planting.hit_same": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Planting.hit_two_new": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Planting.hit_two_old": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Planting.hits_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "2016db1eafa372501de1ceb29c1a72affdf37cedc72cad15f46f8b959b766677"
+    },
+    "TranslatePurity": {
+      "axioms": {
+        "LTS142.Planting.planted_free": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Planting.pure_progression": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "7e8cb93b7cd330202538754340e3346465661c8a79a913349d388f95259052d4"
+    },
+    "TwoArcDigit": {
+      "axioms": {
+        "LTS142.TwoArc.digit_bounds": [
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.TwoArc.digit_curvature": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.TwoArc.digit_pattern": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "beb29afd6fcada08d293f20e269d142d690de764b6861969f47dfb26af9e0fa6"
+    },
+    "UniformGap": {
+      "axioms": {
+        "LTS142.Gap.banach_gap": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Gap.uniform_gap_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Gap.window_variation": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "cb2eaca4b3880efe370a01b998f8630aec06041dcab20239245763744d010696"
+    },
+    "UniformGrid": {
+      "leanchecker": "passed",
+      "sha256": "5231b081c73a4e8927650a79dfcc8d8f714a87447e2bc8e382745a56dafac4ec"
+    },
+    "UniversalExtensions": {
+      "axioms": {
+        "LTS142.ExtensionGraph.edge_sufficient": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ExtensionGraph.family_eq": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ExtensionGraph.four_in_set": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ExtensionGraph.node_outside": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.ExtensionGraph.universal_extensions": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "c074b5b5ffde732933561cdde98a5949c7d933337a560fe90b96fc8dd47fde3f"
+    },
+    "WidthExtraction": {
+      "axioms": {
+        "LTS142.Entropy.bounded_observable_extraction": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Entropy.lifetime_bucket_free": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Entropy.model_separates": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Entropy.robust_width": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "6da050dde715501b0e0e318aaa2292c15725f66f9f10a47696ace54d1fa68211"
+    },
+    "WindowAverage": {
+      "leanchecker": "passed",
+      "sha256": "c5fefc5b65772c779dc2d467d84ac120326794d69a562c27fc595b705ca1d17f"
+    },
+    "WindowCoverage": {
+      "axioms": {
+        "LTS142.Coverage.clipped_step": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Coverage.fixed_window": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Coverage.interval_cap": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Coverage.local_degree_window": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Coverage.simultaneous_windows": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Coverage.width_range": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "1b021ada0f0d94a36cfbd3e7cd1981fda9b797c8f6e62513c10e36a0a45b5fae"
+    },
+    "WindowEdges": {
+      "leanchecker": "passed",
+      "sha256": "8f43a2fff4d4907891a477b6f7874dde85b43166d41dd4d5bc3cfcc5cb6a6bc8"
+    },
+    "WindowVariation": {
+      "leanchecker": "passed",
+      "sha256": "1fc16f609aa3643c85f485818538b3c3343933ac41a1f4985a84728c439b8ceb"
+    }
+  },
+  "named_research_results": 459,
+  "research_modules": [
+    "AdjacentGapScales",
+    "AllDirections",
+    "BalancedConjecture",
+    "BalancedDirections",
+    "BalancedOrbit",
+    "BalancedPotential",
+    "BalancedWalk",
+    "BoundaryClassification",
+    "BoundaryExtension",
+    "BoundaryFastCertificate",
+    "BoundaryList",
+    "BoundaryMaximality",
+    "BufferedLayers",
+    "BufferedRuler",
+    "CenteredCoverage",
+    "CenteredStencils",
+    "ColorMatching",
+    "CompleteStrictGap",
+    "CrossedDigits",
+    "CyclicAlphabet",
+    "CyclicGuards",
+    "DensityDrops",
+    "DifferenceClique",
+    "DigitPersistence",
+    "DirectionBudget",
+    "DirectionalConstruction",
+    "DisjointTrials",
+    "DyadicRadius",
+    "EnergyBand",
+    "ExceptionalDigit",
+    "ExtensionClassification",
+    "ExtensionEmbedding",
+    "ExtensionRows",
+    "ExtremalRadiusLaw",
+    "ExtremalShiftLayers",
+    "ExtremalSubadd",
+    "FiniteSeparators",
+    "FourCycle",
+    "GapFrequency",
+    "GeneralDensityDrops",
+    "GeneralGapWindow",
+    "GeneralLayers",
+    "GibbsTilt",
+    "GreedyShiftCover",
+    "GuardLabels",
+    "HalfDigitCapacity",
+    "HintedBoundary",
+    "InfiniteRestrictedBasis",
+    "IntactBlock",
+    "IntegerProjection",
+    "IntervalConstruction",
+    "IntervalMidpointBasis",
+    "JointGapDensity",
+    "LeastLifetime",
+    "LifetimeScale",
+    "LocalMidpointBasis",
+    "LocalStencils",
+    "ManuscriptInterface",
+    "ManuscriptTransfer",
+    "MidpointBarrier",
+    "MidpointEntropy",
+    "ModularSeed",
+    "NearLinearGap",
+    "NearMaxExtensions",
+    "OptimizedConstruction",
+    "OrbitPadding",
+    "OrbitWitness",
+    "PaddedProbe",
+    "PeriodicRuler",
+    "PlantedLifetime",
+    "PowerGapDensity",
+    "PrefixBranches",
+    "PublishedComparisons",
+    "QuantitativeGap",
+    "RadiusComparison",
+    "RadiusLimit",
+    "RadiusPacking",
+    "RadixSeparation",
+    "RectangleDefect",
+    "RestrictedSums",
+    "RobustLifetime",
+    "RothGapScale",
+    "SameIntervalPlanting",
+    "ScalablePalette",
+    "SelectableRulers",
+    "SeparatedGraft",
+    "SharedGapScale",
+    "SharpBoundary",
+    "ShiftedFibers",
+    "SmoothScales",
+    "SparseAlphabet",
+    "SpherePalette",
+    "SquarePaletteBound",
+    "StableRectangles",
+    "StationaryFirings",
+    "StrictExtremalGap",
+    "SymmetricCapacity",
+    "SymmetricCeilings",
+    "ThreeLayerAlphabet",
+    "ThreeLayerBands",
+    "ThreeLayerEnergy",
+    "ThreeLayerGeometry",
+    "ThreeLayerInterval",
+    "ThreeLayerOptimized",
+    "ThreeLayerRows",
+    "ThreeLayerSeparation",
+    "ThreeRadiusDigits",
+    "ThreeRadiusInterval",
+    "ThreeRadiusLimit",
+    "TraceRange13To24",
+    "TraceRange1To12",
+    "TraceRange25To36",
+    "TraceRange37To47",
+    "TraceRange48To53",
+    "TranslateAverage",
+    "TranslateHazards",
+    "TranslatePurity",
+    "TwoArcDigit",
+    "UniformGap",
+    "UniversalExtensions",
+    "WidthExtraction",
+    "WindowCoverage"
+  ]
+}
