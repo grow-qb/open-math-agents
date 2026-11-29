@@ -33,8 +33,8 @@ theorem grid_period_bound (n : ℕ) : gridPeriod n≤2^(2*n^2+106*n+251) := by
 
 /-- Trade a low prefix of exponential-in-n length for a palette whose
 number of colors is within an exponential-in-n factor of 2^(n²). -/
-theorem grid_palette (n : ℕ) :
-    ∃ (J : ℕ) (R : Ruler (gridPeriod n)), highWidth n≤guardCount n*J ∧ Basis R J := by
+theorem grid_cross_palette (n : ℕ) :
+    ∃ (J : ℕ) (R : Ruler (gridPeriod n)), highWidth n≤guardCount n*J ∧ CrossBasis R J := by
   have hK : 0<guardCount n := by unfold guardCount; positivity
   have hQ : 0<highWidth n := by unfold highWidth; positivity
   have hP : 0<prefixWidth n := by unfold prefixWidth; positivity
@@ -58,10 +58,15 @@ theorem grid_palette (n : ℕ) :
     exact_mod_cast hh
   obtain ⟨A',hA'⟩ : ∃ A' : Ruler (prefixWidth n), Paired A' (2^(8*n+17+1)) :=
     hcast ▸ (show ∃ A' : Ruler (79*6241^(8*n+17+1)), Paired A' (2^(8*n+17+1)) from ⟨A,hA⟩)
-  have hgood := cross_supply hp hq hk hlim A' hA' G E he
+  have hgood := cross_supply_all hp hq hk hlim A' hA' G E he
   have hp' : ((prefixWidth n:ℤ)*(highWidth n*highWidth n:ℤ))=gridPeriod n := by simp only [gridPeriod,Nat.cast_mul]
-  obtain ⟨R,hR⟩ : ∃ R : Ruler (gridPeriod n), Basis R J := by
+  obtain ⟨R,hR⟩ : ∃ R : Ruler (gridPeriod n), CrossBasis R J := by
     rw [← hp']; exact ⟨_,hgood⟩
   exact ⟨J,R,hJ,hR⟩
+
+theorem grid_palette (n : ℕ) :
+    ∃ (J : ℕ) (R : Ruler (gridPeriod n)), highWidth n≤guardCount n*J ∧ Basis R J := by
+  obtain ⟨J,R,hJ,h⟩ := grid_cross_palette n
+  exact ⟨J,R,hJ,cross_diagonal h⟩
 
 end LTS142.Rulers

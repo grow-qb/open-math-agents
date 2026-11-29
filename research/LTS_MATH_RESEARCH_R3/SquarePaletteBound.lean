@@ -42,16 +42,21 @@ theorem rounded_grid_cost {T : ℕ} (hT : 0<T) :
 
 /-- Asymptotically optimal modulus exponent for a four-free union of
 disjoint complete restricted sum bases indexed by all T colors. -/
-theorem near_square_palette {T : ℕ} (hT : 0<T) :
-    ∃ (P : ℕ) (R : Ruler P), 0<P ∧ P≤T^2*squareOverhead T ∧ Basis R T := by
+theorem near_square_cross_palette {T : ℕ} (hT : 0<T) :
+    ∃ (P : ℕ) (R : Ruler P), 0<P ∧ P≤T^2*squareOverhead T ∧ CrossBasis R T := by
   let n := paletteDepth T
-  obtain ⟨J,R,hcap,hR⟩ := grid_palette n
+  obtain ⟨J,R,hcap,hR⟩ := grid_cross_palette n
   have hK : 0<guardCount n := by unfold guardCount; positivity
   have h := (enough_labels T).trans hcap
   have hJ : T≤J := Nat.le_of_mul_le_mul_left (by simpa only [Nat.mul_comm T] using h) hK
   refine ⟨gridPeriod n,R,?_,rounded_grid_cost hT,?_⟩
   · unfold gridPeriod prefixWidth highWidth; positivity
-  · intro j hj hj' t
-    exact hR j hj (hj'.trans_le (by exact_mod_cast hJ)) t
+  · intro j k hj hj' hk hk' t
+    exact hR j k hj (hj'.trans_le (by exact_mod_cast hJ)) hk (hk'.trans_le (by exact_mod_cast hJ)) t
+
+theorem near_square_palette {T : ℕ} (hT : 0<T) :
+    ∃ (P : ℕ) (R : Ruler P), 0<P ∧ P≤T^2*squareOverhead T ∧ Basis R T := by
+  obtain ⟨P,R,hp,hsize,h⟩ := near_square_cross_palette hT
+  exact ⟨P,R,hp,hsize,cross_diagonal h⟩
 
 end LTS142.Rulers

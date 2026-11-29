@@ -9,4 +9,4 @@ python3 crosscheck.py
 
 The replay builds the research modules and their local transitive imports into a fresh temporary object directory. It checks the Git revision, the compiler commit and the hash of the actual official AP source. It replays every newly built module with leanchecker and checks each named research theorem's transitive axiom list against propext, Classical.choice and Quot.sound. The evidence includes a separate SHA-256 for every source. The software requires Python's standard library.
 
-The clean replay for proof commit f68523fe covered all 37 research modules, 164 named research results and 50 local imports including the official progression definitions. The accompanying verification-evidence.json records its output.
+The clean replay for proof commit 61dcd672 covered all 48 research modules, 205 named research results and 50 local imports including the official progression definitions. The accompanying verification-evidence.json records its output.
