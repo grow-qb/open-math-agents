@@ -60,6 +60,109 @@
       "leanchecker": "passed",
       "sha256": "f3906e2cd3d99fd814748bd36a03255a036b67859c19b8e949c47843a9ec7d65"
     },
+    "BoundaryClassification": {
+      "axioms": {
+        "LTS142.Boundary.all_traces": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Boundary.catalog_valid": [],
+        "LTS142.Boundary.options_complete": [
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Boundary.saturated_bounded": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Boundary.trace_sound": [
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "43256c6432aaabb2859cc22e87c28e826116b82145de673e460c047d3157c191"
+    },
+    "BoundaryExtension": {
+      "axioms": {
+        "LTS142.Boundary.add_child": [
+          "propext"
+        ],
+        "LTS142.Boundary.boundary_branch": [
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Boundary.can_insert": [
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Boundary.no_children": [
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Boundary.options_sound": [
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Boundary.three_conflict": [
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "30be951bd5bc5c9a41c07e14d23b27d801c2e7011aef95598212a7f576da6dc6"
+    },
+    "BoundaryFastCertificate": {
+      "axioms": {
+        "LTS142.Boundary.boundary_open": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "724cbfd12496dfd7e7c31d9dfb3b63220dd64ce607e80e366a7348c83e6842e4"
+    },
+    "BoundaryList": {
+      "axioms": {
+        "LTS142.Boundary.catalog_count": []
+      },
+      "leanchecker": "passed",
+      "sha256": "b18d4f44a1da3d086915250fdbdfdab293e9daf6d4f9e6931b7138996e556a9a"
+    },
+    "BoundaryMaximality": {
+      "axioms": {
+        "LTS142.Boundary.equality_forces_trace": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Boundary.maximal_four_catalog": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Boundary.saturation_iff": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Boundary.shift_no_three": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Boundary.visible_insert": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "6caa0e1c6375b4f5aa8b16add5511bbb98a2f6e527e20841ec19e9a146c1816a"
+    },
     "BufferedLayers": {
       "axioms": {
         "LTS142.Rulers.finite_local_basis": [
@@ -148,6 +251,27 @@
       },
       "leanchecker": "passed",
       "sha256": "e08c159ff59b7f156cfbdd1027238dff50492e68a0e6d2b5693f8af866f1a456"
+    },
+    "CompleteStrictGap": {
+      "axioms": {
+        "LTS142.Gap.cleanFour_sound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Gap.finite_competitors": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Gap.strict_all": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "a18f5a512a600a494b68299c21b2c87db001350a208ec032fd27e4dde64a7a1e"
     },
     "CrossedDigits": {
       "axioms": {
@@ -496,6 +620,32 @@
       "leanchecker": "passed",
       "sha256": "094b99fa46dcdcaef98e987efd1945fcd31f5add1293eeba28b9b09fbf98893b"
     },
+    "GapFrequency": {
+      "axioms": {
+        "LTS142.Gap.finite_gap_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Gap.growing_window_sum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Gap.monotone_positive": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Gap.unbounded_prefix": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "1aff8f0b2b72d6bbbacce59c2f2ca9df25da000ab1548e0c3275e7167e7b41c8"
+    },
     "GeneralLayers": {
       "axioms": {
         "LTS142.Rulers.expanded_positive": [
@@ -586,6 +736,28 @@
       },
       "leanchecker": "passed",
       "sha256": "ca185258c0c206ca0c938117970089193f19210f1a086fd1f7aff8e032112157"
+    },
+    "HintedBoundary": {
+      "axioms": {
+        "LTS142.Boundary.checked_options": [
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Boundary.hint_sound": [
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Boundary.hinted_branch": [
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Boundary.maximal_trace": [
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "9aff6e035966ce56e32911825100b8f33c54c0310ac47c7555b59698231737c6"
     },
     "InfiniteRestrictedBasis": {
       "axioms": {
@@ -1205,6 +1377,22 @@
       "leanchecker": "passed",
       "sha256": "04721b7ac40f55c3a2906c0e1557623f8bf93ba6fff247f405649903105fe535"
     },
+    "SeparatedGraft": {
+      "axioms": {
+        "LTS142.Gap.graft_free": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Gap.larger_from_prefix": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "6c5d802e365bcfdbfa41c88d8ef3ac221eba6d0726102764f5f3b277478e86a1"
+    },
     "ShiftedFibers": {
       "axioms": {
         "LTS142.Rulers.bad_pair_card": [
@@ -1247,6 +1435,27 @@
     "SlowModes": {
       "leanchecker": "passed",
       "sha256": "5b677433809091ae7f5320869ef997b18f7f489ddf0f389428938b7ccd07af79"
+    },
+    "SmoothScales": {
+      "axioms": {
+        "LTS142.Rulers.seven_multiplicity": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.smooth_neighbors": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.smooth_net": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "fa83f3dc1876269ee00ede537d30e55ab73a77d76755d16682ac9884e1fc33b7"
     },
     "SpectralChange": {
       "leanchecker": "passed",
@@ -1346,6 +1555,22 @@
     "StepFibers": {
       "leanchecker": "passed",
       "sha256": "f16fcce2290b86a8de0b67e86ce0e5c1e97c032a659952d61c425b7f9285202e"
+    },
+    "StrictExtremalGap": {
+      "axioms": {
+        "LTS142.Gap.boundary_augmentation": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Gap.strict_extremal_gap": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "bf31b1d442b99f149ce4721222c43f81ab56991d2bd7775b43e9d35042cfb2d0"
     },
     "StrideGrowth": {
       "leanchecker": "passed",
@@ -1577,6 +1802,139 @@
       "leanchecker": "passed",
       "sha256": "e2eada0a0d0cefd9e5759cf71448cff9ad5bacf9d4bc030c8b5164fbb5089159"
     },
+    "ThreeRadiusDigits": {
+      "axioms": {
+        "LTS142.Rulers.combine_rigid": [
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.mixed_dimensions": [
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.pure_dimensions": [
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.radix_combine": [
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "40465578f07d2ffa259abf8fb99a7f1e4f5faca3db45b590f33cf2fa2a465d31"
+    },
+    "ThreeRadiusInterval": {
+      "axioms": {
+        "LTS142.Rulers.exact_ternary_radius": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.feasible_shorten": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.pairLayer_rigid": [
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.radius_shorten": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.three_interior_missing": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.three_radius_lower": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.three_radius_witness": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "2e37eefc2f4b542d57dac55ff0edd271095de3bd7472bb42c7836dc99ae19769"
+    },
+    "ThreeRadiusLimit": {
+      "axioms": {
+        "LTS142.Rulers.three_radius_limit": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Rulers.three_radius_squeeze": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "6ead296afd8af3243a468067988c5a389c6e887bcbbe9306096ccc8e148a590f"
+    },
+    "TraceRange13To24": {
+      "axioms": {
+        "LTS142.Boundary.lengths_13_24": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "daab9dde0b027923a54ffbfeff0d2113af58db722704accbaaf0d15a1266c195"
+    },
+    "TraceRange1To12": {
+      "axioms": {
+        "LTS142.Boundary.lengths_1_12": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "465e222429720dc4e5284d431b6f3f9a8ea3a15be52e633a0ae568bc15f6dfda"
+    },
+    "TraceRange25To36": {
+      "axioms": {
+        "LTS142.Boundary.lengths_25_36": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "c025fe93e27cec567f95955da32b5e6b336af74a07f5e42f085f4e05888de437"
+    },
+    "TraceRange37To47": {
+      "axioms": {
+        "LTS142.Boundary.lengths_37_47": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "7fec3c112be549fff5820aed1564e105f90260be54c6113ec2b2abfabf41b5e8"
+    },
+    "TraceRange48To53": {
+      "axioms": {
+        "LTS142.Boundary.lengths_48_53": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "9c8026fb4c5c0d7328f5c89c1c959daa1eb2c1fbe16059985b321e2ae0d86250"
+    },
     "TwoArcDigit": {
       "axioms": {
         "LTS142.TwoArc.digit_bounds": [
@@ -1596,6 +1954,27 @@
       },
       "leanchecker": "passed",
       "sha256": "beb29afd6fcada08d293f20e269d142d690de764b6861969f47dfb26af9e0fa6"
+    },
+    "UniformGap": {
+      "axioms": {
+        "LTS142.Gap.banach_gap": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Gap.uniform_gap_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LTS142.Gap.window_variation": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "leanchecker": "passed",
+      "sha256": "cb2eaca4b3880efe370a01b998f8630aec06041dcab20239245763744d010696"
     },
     "UniformGrid": {
       "leanchecker": "passed",
@@ -1650,14 +2029,20 @@
       "sha256": "1fc16f609aa3643c85f485818538b3c3343933ac41a1f4985a84728c439b8ceb"
     }
   },
-  "named_research_results": 231,
+  "named_research_results": 288,
   "research_modules": [
     "AllDirections",
     "BalancedConjecture",
+    "BoundaryClassification",
+    "BoundaryExtension",
+    "BoundaryFastCertificate",
+    "BoundaryList",
+    "BoundaryMaximality",
     "BufferedLayers",
     "BufferedRuler",
     "CenteredCoverage",
     "ColorMatching",
+    "CompleteStrictGap",
     "CrossedDigits",
     "CyclicAlphabet",
     "CyclicGuards",
@@ -1669,9 +2054,11 @@
     "ExceptionalDigit",
     "ExtremalRadiusLaw",
     "ExtremalShiftLayers",
+    "GapFrequency",
     "GeneralLayers",
     "GreedyShiftCover",
     "GuardLabels",
+    "HintedBoundary",
     "InfiniteRestrictedBasis",
     "IntactBlock",
     "IntervalConstruction",
@@ -1693,9 +2080,12 @@
     "RobustLifetime",
     "ScalablePalette",
     "SelectableRulers",
+    "SeparatedGraft",
     "ShiftedFibers",
+    "SmoothScales",
     "SpherePalette",
     "SquarePaletteBound",
+    "StrictExtremalGap",
     "ThreeLayerAlphabet",
     "ThreeLayerBands",
     "ThreeLayerEnergy",
@@ -1704,7 +2094,16 @@
     "ThreeLayerOptimized",
     "ThreeLayerRows",
     "ThreeLayerSeparation",
+    "ThreeRadiusDigits",
+    "ThreeRadiusInterval",
+    "ThreeRadiusLimit",
+    "TraceRange13To24",
+    "TraceRange1To12",
+    "TraceRange25To36",
+    "TraceRange37To47",
+    "TraceRange48To53",
     "TwoArcDigit",
+    "UniformGap",
     "WindowCoverage"
   ]
 }
