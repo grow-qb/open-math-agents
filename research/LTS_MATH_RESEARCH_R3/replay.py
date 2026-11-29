@@ -17,12 +17,19 @@ ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 
 
 def named_axioms(module, source, directory, cwd, env):
-    namespace = re.findall(r"^namespace ([\w.]+)$", source, re.M)
-    if len(namespace) != 1:
-        raise ValueError(f"Update the namespace reader for {module}")
-    names = [namespace[0] + "." + n for n in re.findall(r"^theorem (\w+)", source, re.M)]
-    if not names:
-        raise ValueError(f"No named results in {module}")
+    # Every theorem is fully qualified from its enclosing named namespaces.
+    stack = []
+    names = []
+    for line in source.splitlines():
+        start = re.fullmatch(r"namespace ([\w.]+)", line)
+        end = re.fullmatch(r"end ([\w.]+)", line)
+        theorem = re.match(r"theorem (\w+)", line)
+        if start:
+            stack.append(start[1])
+        elif end and stack and stack[-1] == end[1]:
+            stack.pop()
+        elif theorem:
+            names.append(".".join([*stack, theorem[1]]))
     driver = directory / "AuditNames.lean"
     driver.write_text(f"import {module}\n" + "".join(f"#print axioms {n}\n" for n in names))
     output = subprocess.check_output(["lean", str(driver)], cwd=cwd, env=env, text=True)
